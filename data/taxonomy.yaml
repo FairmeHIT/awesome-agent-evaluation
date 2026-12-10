@@ -1,0 +1,108 @@
+# awesome-agent-evaluation 分类体系与收录红线
+# 由 scripts/build.py 与 scripts/validate.py 读取。
+
+# 阶段：评测流水线主轴（README 的地图按此顺序展开）
+stages:
+  - id: foundations
+    name:
+      en: "Foundations, Surveys & Positions"
+      zh: "基础、综述与立场"
+    question:
+      en: "What is agent evaluation, and what does the field already agree on?"
+      zh: "Agent 评测是什么？领域已经形成哪些共识？"
+  - id: task-benchmark
+    name:
+      en: "Tasks & Benchmarks"
+      zh: "任务与基准"
+    question:
+      en: "What do we ask the agent to do, and how are tasks versioned and audited?"
+      zh: "让 agent 做什么？任务如何版本化与审计？"
+  - id: execution-isolation
+    name:
+      en: "Execution, Sandboxes & Isolation"
+      zh: "执行、沙箱与隔离"
+    question:
+      en: "How do we run trials reproducibly without the environment contaminating results?"
+      zh: "如何可复现地跑 trial，且不让环境污染结果？"
+  - id: observation-evidence
+    name:
+      en: "Observation, Traces & Evidence"
+      zh: "观测、轨迹与证据"
+    question:
+      en: "How do we know what happened, and what can each kind of evidence prove?"
+      zh: "如何知道发生了什么？每类证据能证明什么？"
+  - id: verification-grading
+    name:
+      en: "Verification, Grading & Judges"
+      zh: "验证、判分与 Judge"
+    question:
+      en: "Who decides success, and how do graders stay calibrated and ungameable?"
+      zh: "谁来判定成功？判分如何保持校准且不可被绕过？"
+  - id: metrics-comparability
+    name:
+      en: "Metrics, Statistics & Comparability"
+      zh: "指标、统计与可比性"
+    question:
+      en: "How are numbers computed, and when may two results be compared?"
+      zh: "数字怎么算？两个结果什么时候可以比较？"
+  - id: efficiency-cost
+    name:
+      en: "Cost, Latency & Efficiency"
+      zh: "成本、时延与效率"
+    question:
+      en: "What does a result cost in time, tokens and money?"
+      zh: "一个结果要花多少时间、token 与金钱？"
+  - id: improvement-loop
+    name:
+      en: "Improvement Loops & Self-Evolution"
+      zh: "改进闭环与自进化"
+    question:
+      en: "How do evaluation results turn into the next change?"
+      zh: "评测结果如何变成下一轮改动？"
+  - id: safety-governance
+    name:
+      en: "Safety, Governance & Auditing"
+      zh: "安全、治理与审计"
+    question:
+      en: "How do we keep evaluations trustworthy and auditable over time?"
+      zh: "如何让评测长期可信、可审计？"
+  - id: platform-production
+    name:
+      en: "Platforms & Production Practice"
+      zh: "平台与生产实践"
+    question:
+      en: "How is all of this run in production?"
+      zh: "这套东西在生产里怎么跑？"
+
+# 条目类型
+types:
+  - id: paper
+    name: {en: "Paper", zh: "论文"}
+  - id: benchmark
+    name: {en: "Benchmark", zh: "基准"}
+  - id: framework
+    name: {en: "Framework", zh: "框架"}
+  - id: tool
+    name: {en: "Tool", zh: "工具"}
+  - id: repo
+    name: {en: "Repository", zh: "仓库"}
+  - id: article
+    name: {en: "Article", zh: "文章"}
+  - id: report
+    name: {en: "Report", zh: "报告"}
+  - id: dataset
+    name: {en: "Dataset", zh: "数据集"}
+
+# 条目状态
+statuses: [active, archived, deprecated]
+
+# 收录红线：命中即拒绝（scripts/validate.py 强制）
+redlines:
+  - pattern: "(?i)agent[ -]?quality[ -]?lab|\\bAQL\\b|\\bEAQE\\b|\\bANWEF\\b|agent-native-eval|71_agent|70_agent|awesome-agent-evaluation"
+    reason:
+      en: "Internal project identifiers must never appear in a public entry."
+      zh: "公开条目中不得出现内部项目标识。"
+  - pattern: "(?i)localhost|127\\.0\\.0\\.1|0\\.0\\.0\\.0|file://|intranet|\\.local\\b"
+    reason:
+      en: "Entries must be reachable from a public URL."
+      zh: "条目必须可从公开链接获取。"

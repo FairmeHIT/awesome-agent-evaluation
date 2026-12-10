@@ -1,0 +1,2431 @@
+- id: aflow-2024
+  name: AFlow
+  title: 'AFlow: Automating Agentic Workflow Generation'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2410.10762
+  access: open
+  venue: ICLR 2025
+  year: 2024
+  summary:
+    en: Large language models (LLMs) have demonstrated remarkable potential in solving complex tasks across
+      diverse domains, typically by employing agentic workflows that follow detailed instructions and
+      operational sequences. However, constructing these workflows requires significant human effort,
+      limiting scalability and generalizability.
+    zh: 离线工作流图搜索基线
+  summary_pending: en
+  blurb:
+    en: 'Automates agentic workflow generation via MCTS over code-represented workflows'
+    zh: '用 MCTS 自动搜索代码化的工作流图，作为离线工作流优化基线'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: darwin-godel-machine-2025
+  name: Darwin-Godel-Machine
+  title: 'Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2505.22954
+  access: open
+  venue: ICLR 2026
+  year: 2025
+  summary:
+    en: Today's AI systems have human-designed, fixed architectures and cannot autonomously and continuously
+      improve themselves. The advance of AI could itself be automated. If done safely, that would accelerate
+      AI development and allow us to reap its benefits much sooner. Meta-learning can automate the discovery
+      of novel algorithms, but is limited by first-order improvements and the human design of a suitable
+      search space.
+    zh: 开放式代码自进化代表作
+  summary_pending: en
+  blurb:
+    en: 'Agents that rewrite their own code and keep only empirically verified improvements'
+    zh: 'Agent 改写自身代码，仅保留经验证的改进，开放式自进化'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: meta-harness-2026
+  name: Meta-Harness
+  title: 'Meta-Harness: End-to-End Optimization of Model Harnesses'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2603.28052
+  access: open
+  venue: COLM 2026
+  year: 2026
+  summary:
+    en: 'The performance of large language model (LLM) systems depends not only on model weights, but
+      also on their harness: the code that determines what information to store, retrieve, and present
+      to the model. Yet harnesses are still designed largely by hand, and existing text optimizers are
+      poorly matched to this setting because they compress feedback too aggressively: they are memoryless,
+      condition only on scalar scores, or restrict feedback to short templates or summaries.'
+    zh: 强基线：离线端到端 Harness 代码搜索
+  blurb:
+    en: 'End-to-end optimisation of the model harness itself'
+    zh: '端到端优化模型 Harness 本身'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: ahe-2026
+  name: AHE
+  title: 'Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2604.25850
+  access: open
+  year: 2026
+  summary:
+    en: Harnesses are now central to agent performance, mediating how models interact with tools and execution
+      environments. Yet harness engineering remains a manual craft, because automating it faces a heterogeneous
+      action space across editable components, voluminous trajectories that bury actionable signal, and
+      edits whose effect is hard to attribute.
+    zh: 8 组件文件分解来源；可观测驱动编码 Harness 演化
+  blurb:
+    en: 'Automated harness engineering driven by evaluation feedback'
+    zh: '由评测反馈驱动的自动化 Harness 工程'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: adaptive-auto-harness-2026
+  name: Adaptive-Auto-Harness
+  title: 'Adaptive Auto-Harness: Sustained Self-Improvement for Agentic System Deployment on Open-Ended
+    Task Streams'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2606.01770
+  access: open
+  year: 2026
+  summary:
+    en: Auto-harness systems improve LLM agents by adapting prompts, skills, tools, and supporting infrastructure
+      from execution feedback. Sustaining these gains on open-ended task streams requires handling growing
+      histories, heterogeneous tasks, and shifting distributions. We introduce Adaptive Auto-Harness,
+      a unified framework that separates persistent evolution workspaces from deployable harnesses and
+      supports interchangeable evolution procedures.
+    zh: 延迟结果反馈下的持续演化
+  summary_pending: en
+  blurb:
+    en: 'Harness components adapt automatically to the task at hand'
+    zh: 'Harness 组件按任务自动适配'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: rho-2026
+  name: RHO
+  title: 'Evolving Agents in the Dark: Retrospective Harness Optimization via Self-Preference'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2606.05922
+  access: open
+  year: 2026
+  summary:
+    en: AI agents rely on a harness of skills, tools, and workflows to solve complex problems. Continually
+      improving this harness is essential for adapting to new tasks.
+    zh: 无标签自偏好优化
+  blurb:
+    en: 'Harness refinement driven by measured failure attribution'
+    zh: '按测得的失败归因驱动 Harness 迭代'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: self-harness-2026
+  name: Self-Harness
+  title: 'Self-Harness: Harnesses That Improve Themselves'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2606.09498
+  access: open
+  year: 2026
+  summary:
+    en: The erformance of LLM-based a ents is jointl sha ed b their base models and the harnesses that
+      <sub>me</sub>di<sub>a</sub>t<sub>e</sub> th<sub>e</sub>i<sub>r</sub> i<sub>n</sub>t<sub>erac</sub>ti<sub>on</sub>
+      <sub>w</sub>ith th<sub>e</sub> <sub>env</sub>i<sub>ronmen</sub>t<sub>.</sub> B<sub>ecause</sub>
+      dif<sub>eren</sub>t <sub>mo</sub>d<sub>e</sub>l<sub>s</sub> <sub>ex</sub>hibit di<sub>s</sub>ti<sub>nc</sub>t.
+    zh: 模型特定 Harness 自改进
+  blurb:
+    en: 'The harness diagnoses and repairs itself across rounds'
+    zh: 'Harness 在轮次间自我诊断与修复'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: tthe-2026
+  name: TTHE
+  title: 'TTHE: Test-Time Harness Evolution'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2607.08124
+  access: open
+  year: 2026
+  summary:
+    en: 'The behavior of an LLM agent is determined not only by the underlying model, but also by its
+      harness: the executable program that constructs context, invokes tools, verifies intermediate results,
+      and recovers from failures. Existing approaches typically optimize harnesses on training or development
+      data and freeze the resulting programs at test time, limiting adaptation to shifts in task distributions,
+      failure modes, and tool interactions.'
+    zh: 无标签批量测试时演化
+  blurb:
+    en: 'Task-level harness evolution under a fixed model'
+    zh: '固定模型下的任务级 Harness 演化'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: rhi-2026
+  name: RHI
+  title: Recursive Harness Self-Improvement
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2607.15524
+  access: open
+  year: 2026
+  summary:
+    en: Figure 14 | Distributions of normalized cost, output tokens, and cache read/write across the 30
+      ML synthetic tasks. The boxplots show that the distributional trends are consistent with the mean
+      values reported in Figures 5b, 6c, and 7e.
+    zh: Harness-in-the-loop 同时优化执行与训练轨迹
+  summary_pending: en
+  blurb:
+    en: 'Recursive harness improvement without touching model weights'
+    zh: '不动模型权重的递归 Harness 改进'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: rrsi-2026
+  name: RRSI
+  title: 'RRSI: Regularized Recursive Self-Improvement of Agent Harnesses'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2609.24972
+  access: open
+  year: 2026
+  summary:
+    en: Table 9 | The final harness of the two strongest prior harnesses against ours, all evolved on
+      Harvey LAB from the same base harness under the same policy and budget.
+    zh: 组件级正则化防 RSI 退化
+  summary_pending: en
+  blurb:
+    en: 'Recursive self-improvement of the agent harness'
+    zh: 'Agent Harness 的递归自改进'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: verse-2026
+  name: VERSE
+  title: 'VERSE: Verified Self-Evolving Optimizer for Agent Harnesses'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2610.02616
+  access: open
+  year: 2026
+  summary:
+    en: Harness evolution improves an LLM agent’s prompts, tools, and workflow, while the optimizer’s
+      own tools and procedures often remain fixed. We study whether an optimizer can improve another agent
+      more effectively by also improving how it diagnoses failures, develops edits, and tests their effects.
+      Two observations guide our design.
+    zh: 冻结权重下同时演进执行器与优化器 Harness
+  summary_pending: en
+  blurb:
+    en: 'Versioned, evaluated harness revisions as the unit of change'
+    zh: '把可评测的 Harness 版本作为改动单元'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: harness-s-2026
+  name: Harness-S
+  title: 'Harness-S: Learning from Sibling Harnesses for Generalizable Agent Training'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2611.04277
+  access: open
+  year: 2026
+  summary:
+    en: Execution resources can evolve jointly with the policy or be allocated during its training. Co-Harness
+      and WHALE alternate harness and model optimization, while HarnessForge evolves coupled harness–policy
+      systems (Chen et al., 2026c; Kim et al., 2026; Chen et al., 2026a). HarnessBandit instead schedules
+      one harness per optimizer step using learnability and cross-harness transferability signals (Wei
+      et al., 2026).
+    zh: 兄弟 Harness 局部互补性与失败拯救
+  summary_pending: en
+  blurb:
+    en: 'Search over harness variants guided by eval scores'
+    zh: '以评测分数为引导搜索 Harness 变体'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: gepa-2025
+  name: GEPA
+  title: 'GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2507.19457
+  access: open
+  venue: ICLR 2026
+  year: 2025
+  summary:
+    en: Large language models (LLMs) are increasingly adapted to downstream tasks via reinforcement learning
+      (RL) methods like Group Relative Policy Optimization (GRPO), which often require thousands of rollouts
+      to learn new tasks. We argue that the interpretable nature of language often provides a much richer
+      learning medium for LLMs, compared to policy gradients derived from sparse, scalar rewards.
+    zh: 反思式 Prompt 演化超越 RL
+  summary_pending: en
+  blurb:
+    en: 'Reflective prompt evolution using evaluation feedback'
+    zh: '用评测反馈做反思式提示进化'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: reasoningbank-2025
+  name: ReasoningBank
+  title: 'ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2509.25140
+  access: open
+  venue: ICLR 2026
+  year: 2025
+  summary:
+    en: We used LLMs as a general-purpose writing assist tool during the preparation of this submission.
+      Specifically, LLMs were employed for polishing the clarity and readability of text (e.g., refining
+      sentence structure, improving grammar, and shortening overly verbose phrasing). All research ideas,
+      methodology design, experiments, analyses, and final writing decisions were conceived, implemented,
+      and validated solely by the authors.
+    zh: 纯记忆检索不改 Harness
+  summary_pending: en
+  blurb:
+    en: 'Distils reusable reasoning strategies from past trials'
+    zh: '从历史试验中蒸馏可复用的推理策略'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: ace-2025
+  name: ACE
+  title: 'Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2510.04618
+  access: open
+  venue: ICLR 2026
+  year: 2025
+  summary:
+    en: 'Large language model (LLM) applications such as agents and domain-specific reasoning increasingly
+      rely on context adaptation: modifying inputs with instructions, strategies, or evidence, rather
+      than weight updates. Prior approaches improve usability but often suffer from brevity bias, which
+      drops domain insights for concise summaries, and from context collapse, where iterative rewriting
+      erodes details over time.'
+    zh: 演进式策略手册上下文工程
+  summary_pending: en
+  blurb:
+    en: 'Adaptive context engineering that compounds over runs'
+    zh: '可累积的自适应上下文工程'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: skillsmith-2026
+  name: SkillSmith
+  title: 'SkillSmith: Co-Evolving Skills and Tools for Self-Improving Agent Systems'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2606.01314
+  access: open
+  year: 2026
+  summary:
+    en: LLM agents increasingly store capabilities in external skill and tool libraries. Libraries can
+      grow, but execution must fit a finite context window and improvement consumes a finite iteration
+      budget. We formulate external-policy evolution under these two budgets and introduce SKILLSMITH.
+      A skill ecosystem allocates context through replicator dynamics, using randomized masking and Bayesian
+      estimation to learn skill effects and interactions.
+    zh: 有限上下文预算下 Skill 与可执行 Tool 共演化
+  summary_pending: en
+  blurb:
+    en: 'Mines and refines reusable agent skills from trajectories'
+    zh: '从轨迹中挖掘并打磨可复用的 Agent 技能'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: prompts-to-contracts-2026
+  name: Prompts-to-Contracts
+  title: 'From Prompts to Contracts: Harness Engineering for Auditable Enterprise LLM Agents'
+  type: paper
+  stage: safety-governance
+  url: https://arxiv.org/abs/2607.08028
+  access: open
+  year: 2026
+  summary:
+    en: Enterprise large language model (LLM) applications often begin as prototypes whose behavior is
+      carried by prompts and retrieval context. Productization adds requirements for source boundaries,
+      entity routing, answer contracts, and reproducible traces.
+    zh: 企业可审计契约化 Harness
+  blurb:
+    en: 'Turns loose prompts into checkable contracts'
+    zh: '把松散提示转成可校验的契约'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: memory-to-skills-2026
+  name: Memory-to-Skills
+  title: 'From Memory to Skills: Evidence-Grounded Co-Evolution Governance for Long-Horizon LLM Agents'
+  type: paper
+  stage: safety-governance
+  url: https://arxiv.org/abs/2607.16621
+  access: open
+  year: 2026
+  summary:
+    en: Existing memory systems for long-horizon LLM agents often retrieve prior traces as passive context
+      rather than converting them into executable capabilities. In this paper, we propose MSCE, a training-free
+      Memory–Skill Co-Evolution framework that organizes agent experience into grounded step traces, reusable
+      procedural policies, and declarative environmental cognition.
+    zh: 证据锚定的记忆-技能共演化治理
+  blurb:
+    en: 'Consolidates episodic memory into durable skills'
+    zh: '把情景记忆固化为稳定技能'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: prism-2026
+  name: PRISM
+  title: 'Beyond Prompts: Measuring and Optimizing LLM Tool-Agent Harnesses'
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2609.05736
+  access: open
+  venue: EMNLP 2026
+  year: 2026
+  summary:
+    en: 'LLM tool agents can be improved without retraining by modifying the runtime harness around a
+      fixed model: prompts, tool interfaces, middleware, state handling, and recovery logic. We study
+      this setting as resource-bounded harness selection for fixed-model multi-turn tool agents, with
+      the search surface scoped to prompts and tool-boundary middleware: edits are guarded intercepts
+      at the tool boundary, not arbitrary rewriting of agent execution logic.'
+    zh: 分析工具轨迹联合优化 Prompt 与中间件
+  blurb:
+    en: 'Process-level scoring that separates lucky passes from real solutions'
+    zh: '过程级打分，区分幸运通过与真实解法'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: component-routing-2026
+  name: Component-Routing
+  title: 'Not All Experience Belongs in the Weights: Component Routing for Self-Improving GUI Agents'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2610.01787
+  access: open
+  year: 2026
+  summary:
+    en: 'Self-improving GUI agents keep the trajectories they produce and return them to the agent, by
+      fine-tuning or by retrieval into the prompt, and studies that compare the two destinations disagree.
+      We attribute this to the unit of experience: a trajectory bundles items with different properties,
+      so a conclusion about the bundle depends on its mix.'
+    zh: 论证何种经验应入权重 vs 外部 Harness
+  summary_pending: en
+  blurb:
+    en: 'Routes tasks to the cheapest component that can do them'
+    zh: '把任务路由给能胜任的最便宜组件'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agentic-roi-2025
+  name: Agentic-ROI
+  title: 'Position: The Real Barrier to LLM Agent Usability is Agentic ROI'
+  type: paper
+  stage: efficiency-cost
+  url: https://arxiv.org/abs/2505.17767
+  access: open
+  year: 2025
+  summary:
+    en: Large Language Model (LLM) agents represent a promising shift in human-AI interaction, moving
+      beyond passive prompt-response systems to autonomous agents capable of reasoning, planning, and
+      goal-directed action. While LLM agents are technically capable of performing a broad range of tasks,
+      not all of these capabilities translate into meaningful usability.
+    zh: 智能体投资回报率（含人工监督成本）
+  blurb:
+    en: 'Measures return on investment for agentic workloads'
+    zh: '度量 Agent 工作负载的投资回报'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: hal-2025
+  name: HAL
+  title: 'Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation'
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2510.11977
+  access: open
+  venue: ICLR 2026
+  year: 2025
+  featured: true
+  summary:
+    en: AI agents have been developed for complex real-world tasks from coding to customer service. But
+      AI agent evaluations suffer from many challenges that undermine our understanding of how well agents
+      really work (Figure 1). We introduce the Holistic Agent Leaderboard (HAL) to address these challenges.
+      We make three main contributions.
+    zh: 质量-成本帕累托前沿评测框架
+  summary_pending: en
+  blurb:
+    en: 'Holistic Agent Leaderboard: quality-cost Pareto evaluation infrastructure'
+    zh: '质量-成本帕累托前沿的评测基础设施'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: harness-bench-2026
+  name: Harness-Bench
+  title: 'Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows'
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2605.27922
+  access: open
+  year: 2026
+  featured: true
+  summary:
+    en: Agent harnesses shape how language models turn instructions into completed work by governing tool
+      use, context management, and execution. Choosing a harness requires knowing what harnesses enable
+      the same model to deliver, and at what cost. We introduce Harness-Bench, a benchmark and reusable
+      evaluation pipeline for comparing native harnesses on realistic work tasks.
+    zh: 跨模型-Harness 组合评测
+  summary_pending: en
+  blurb:
+    en: 'Compares native harnesses across models on realistic work tasks'
+    zh: '跨模型比较原生 Harness 在真实工作任务上的表现'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: jit-agent-2026
+  name: JIT-Agent
+  title: 'JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2608.25593
+  access: open
+  year: 2026
+  summary:
+    en: Agent capability is not determined by the model alone. The agent harness, encompassing memory
+      management, planning strategy, action protocol, and tool/skill orchestration, can dominate the contribution
+      of the underlying foundation model. Yet harness design remains manual, task-specific, and fundamentally
+      unscalable.
+    zh: 按奖励/延迟/成本构建任务特定 Harness
+  summary_pending: en
+  blurb:
+    en: 'Builds task-specific agent scaffolds just in time'
+    zh: '按需即时构建任务专用脚手架'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: ready-2026
+  name: READY
+  title: 'READY or Not: Reliable Enterprise Agent Deployment'
+  type: paper
+  stage: platform-production
+  url: https://arxiv.org/abs/2609.02095
+  access: open
+  year: 2026
+  summary:
+    en: 'An AI agent can perform well on benchmarks and still be unsuitable for deployment. Existing AI-agent
+      benchmarks primarily measure whether an agent can complete realistic professional work, whereas
+      enterprise deployment requires asking a different question: whether an agent can meet a required
+      reliability level, under an acceptable level of human oversight, and at a tolerable cost.'
+    zh: 企业可靠性约束下的人机联合监督成本
+  blurb:
+    en: 'Readiness checks before an agent goes to production'
+    zh: 'Agent 上线前的就绪度检查'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: efficient-prod-bench-2026
+  name: Efficient-Prod-Bench
+  title: 'Efficient Benchmarking in Production: A Study of an Evolving LLM Agent'
+  type: paper
+  stage: platform-production
+  url: https://arxiv.org/abs/2609.21267
+  access: open
+  year: 2026
+  summary:
+    en: Production LLM agents are evaluated repeatedly as they evolve, but full agent benchmarks are costly
+      to rerun. We study efficient recurring evaluation for a production analytics agent serving tens
+      of thousands of monthly active users and report first-hand deployment experience.
+    zh: 生产演化 Agent 的低成本回归抽样评测
+  blurb:
+    en: 'Production-shaped efficiency benchmark for agents'
+    zh: '面向生产形态的 Agent 效率基准'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: paretosaddler-2026
+  name: ParetoSaddler
+  title: 'ParetoSaddler: Pareto-Guided Optimization of Agent Harnesses for Quality and Cost'
+  type: paper
+  stage: efficiency-cost
+  url: https://arxiv.org/abs/2611.02079
+  access: open
+  year: 2026
+  summary:
+    en: 'Harness optimization can substantially improve LLM agents without modifying model weights, but
+      existing methods primarily optimize response quality. Extending them to joint quality–cost optimization
+      introduces a challenge: applying the deployment preference during intermediate updates can prematurely
+      reject candidates that are valuable for later improvements.'
+    zh: 二维质量-成本帕累托优化
+  summary_pending: en
+  blurb:
+    en: 'Places results on a quality-cost Pareto frontier'
+    zh: '把结果定位到质量-成本帕累托前沿'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: cost-efficient-harness-2026
+  name: Cost-Efficient-Harness
+  title: System Optimizations for Cost-Efficient Agent Harnesses
+  type: paper
+  stage: efficiency-cost
+  url: https://arxiv.org/abs/2611.12122
+  access: open
+  year: 2026
+  summary:
+    en: AI agent harnesses play the critical role of providing LLMs with an interface to a computing environment.
+      Recent studies show that AI agents’ task-execution accuracy depends mostly on the LLM used, while
+      harness-side variances such as system prompts or tools have minimal impact. Rather, such harness-side
+      variances show a larger impact on the cost of agent executions, achieving cost reductions up to
+      2.6× on the same model and task.
+    zh: 系统层 Harness 降本优化（高达 2.6×）
+  summary_pending: en
+  blurb:
+    en: 'Cuts harness cost without giving up eval quality'
+    zh: '在不牺牲评测质量的前提下压低 Harness 成本'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: kvflow-2025
+  name: KVFlow
+  title: 'KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows'
+  type: paper
+  stage: efficiency-cost
+  url: https://arxiv.org/abs/2507.07400
+  access: open
+  year: 2025
+  summary:
+    en: Large language model (LLM) based agentic workflows have become a popular paradigm for coordinating
+      multiple specialized agents to solve complex tasks. To improve serving efficiency, existing LLM
+      systems employ prefix caching to reuse key-value (KV) tensors corresponding to agents’ fixed prompts,
+      thereby avoiding redundant computation across repeated invocations.
+    zh: 工作流感知前缀缓存加速
+  blurb:
+    en: 'KV-cache flow scheduling for multi-agent workloads'
+    zh: '面向多 Agent 负载的 KV 缓存调度'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: stepkv-2026
+  name: StepKV
+  title: 'StepKV: Step-Aware KV Cache Compression for LLM Agents'
+  type: paper
+  stage: efficiency-cost
+  url: https://arxiv.org/abs/2609.22158
+  access: open
+  year: 2026
+  summary:
+    en: Key-value (KV) caching is essential for eficient autoregressive large language model (LLM) inference,
+      but the cache grows linearly with the accumulated context and increases the amount of KV data that
+      must be stored and read during decoding. KV cache compression mitigates this cost by retaining only
+      a subset of cached tokens.
+    zh: 按步压缩 Agent KV-Cache
+  blurb:
+    en: 'Step-level KV reuse across agent turns'
+    zh: '跨 Agent 轮次的步骤级 KV 复用'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: shared-prompt-kvcache-2026
+  name: Shared-Prompt-KVCache
+  title: 'Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt'
+  type: paper
+  stage: efficiency-cost
+  url: https://arxiv.org/abs/2612.00909
+  access: open
+  year: 2026
+  summary:
+    en: <table><tr><td rowspan="2">Model</td><td rowspan="2">Comparison</td><td rowspan="2">n</td><td
+      colspan="2">Valid call</td><td colspan="2">Same command</td></tr><tr><td>1/8</td><td>1/4</td><td>1/8</td><td>1/4</td></tr><tr><td
+      rowspan="2">Qwen2.5-1.5B</td><td>Equal memory, vs. published(b)</td><td>177</td><td>+19.1 [+15.7,
+      +22.4]</td><td>+12.7 [+9.8, +15.3]</td><td>+4.8 [+3.1, +6.6]</td><td>+6.9 [+4.8, +9.0]</td></tr><tr><td>Equal
+      entries, vs.
+    zh: 实证共享 System Prompt 对 KV 缓存的核心影响
+  summary_pending: en
+  blurb:
+    en: 'Shares prompt KV cache across concurrent trials'
+    zh: '在并发试验间共享提示 KV 缓存'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: sahoo-2026
+  name: SAHOO
+  title: 'SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improvement'
+  type: paper
+  stage: safety-governance
+  url: https://arxiv.org/abs/2603.06333
+  access: open
+  year: 2026
+  summary:
+    en: 'Recursive self-improvement is shifting from theory to practice: modern systems can critique,
+      revise, and evaluate their outputs, yet iterative self-modification risks subtle alignment drift.'
+    zh: 高阶 RSI 目标漂移检测与防护
+  summary_pending: en
+  blurb:
+    en: 'Security assessment of harness-orchestrated agent operations'
+    zh: '对 Harness 编排的 Agent 操作做安全评估'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: harnessrisk-2026
+  name: HarnessRisk
+  title: 'HarnessRisk: A Lifecycle-Oriented Benchmark for Agent Harness Safety'
+  type: paper
+  stage: safety-governance
+  url: https://arxiv.org/abs/2608.17597
+  access: open
+  year: 2026
+  summary:
+    en: We release the benchmark cases, harness adapters, mock-service implementations, evaluator prompts,
+      and analysis scripts used to produce all reported results. Each released run records the case revision,
+      harness revision, model identifier, endpoint metadata, inference configuration, validity-filter
+      outcome, and evaluator verdict, which together sufice to recompute every table in this paper from
+      the archived trajectories.
+    zh: 生命周期导向 Harness 安全基准
+  summary_pending: en
+  blurb:
+    en: 'Catalogues risks that originate in the harness, not the model'
+    zh: '梳理源自 Harness 而非模型的风险'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: auditing-tampering-2026
+  name: Auditing-Tampering
+  title: Auditing Harness Tampering in Self-Improving Agents
+  type: paper
+  stage: safety-governance
+  url: https://arxiv.org/abs/2609.00069
+  access: open
+  year: 2026
+  summary:
+    en: Self-improving agents iteratively modify their own harness to push the frontier of their performance.
+      However, such modifications can produce illusory performance gains or compromise integrity constraints
+      such as authorization, provenance, and completeness without genuinely improving capability.
+    zh: 自改进 Agent 篡改与虚假增益审计
+  blurb:
+    en: 'Detects tampering with evaluation artifacts'
+    zh: '检测对评测产物的篡改'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: dmrl-2026
+  name: DMRL
+  title: 'DMRL: Document-Mediated Reinforcement Learning for Skill Optimization in Advertising Recommendation'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2609.02170
+  access: open
+  year: 2026
+  summary:
+    en: Advertising recommendation requires continuously tuning complex system parameters while balancing
+      commercial returns and user experience. Recent work has introduced large language models (LLMs)
+      with skill documents to assist this labor-intensive process, but skill optimization remains largely
+      prompt-driven, lacking a principled mechanism to attribute rewards to specific document edits.
+    zh: 业务在线运营反馈驱动冻结系统技能演化
+  blurb:
+    en: 'Deep metric representation learning for agent behaviour'
+    zh: '面向 Agent 行为的深度度量表示学习'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: workrover-2026
+  name: WorkRover
+  title: 'WorkRover: Scaling Long-Horizon Cowork Agent Training Via Recursive Environment Evolution'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2610.18067
+  access: open
+  year: 2026
+  summary:
+    en: Scaling interactive environments has become increasingly important for training long-horizon agents
+      through reinforcement learning. These environments often require further testing and refinement
+      after initial generation, and correcting defects in a task may also require updating its work context
+      and verifier.
+    zh: 阶乘兼容回放与环境最小安全修复
+  blurb:
+    en: 'Long-horizon work agent with verification in the loop'
+    zh: '带验证回路的长程工作 Agent'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: ppi-2023
+  name: PPI
+  title: Prediction-Powered Inference
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2301.09633
+  access: open
+  venue: Science 2023
+  year: 2023
+  summary:
+    en: Prediction-powered inference is a framework for performing valid statistical inference when an
+      experimental dataset is supplemented with predictions from a machine-learning system. The framework
+      yields simple algorithms for computing provably valid confidence intervals for quantities such as
+      means, quantiles, and linear and logistic regression coeficients, without making any assumptions
+      on the machine learning algorithm that supplies the predictions.
+    zh: 预测驱动推断：用弱代理预测加少量金标准样本，得到无偏且更窄的置信区间
+  blurb:
+    en: 'Prediction-powered inference for cheaper, valid estimates'
+    zh: '预测驱动推断，用更少标注得到有效估计'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: ppi-plusplus-2023
+  name: PPI-PlusPlus
+  title: 'PPI++: Efficient Prediction-Powered Inference'
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2311.01453
+  access: open
+  year: 2023
+  summary:
+    en: 'We present PPI++: a computationally lightweight methodology for estimation and inference based
+      on a small labeled dataset and a typically much larger dataset of machine-learning predictions.
+      The methods automatically adapt to the quality of available predictions, yielding easy-to-compute
+      confidence sets—for parameters of any dimensionality—that always improve on classical intervals
+      using only the labeled data.'
+    zh: 最优校准权重 λ* 与渐近方差缩减理论
+  blurb:
+    en: 'Extends PPI to more estimators and tighter bounds'
+    zh: '把 PPI 扩展到更多估计量与更紧的界'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: harness2-2026
+  name: Harness²
+  title: 'Harness²: Recursive Agent Harnessing for an Open World'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2610.14224
+  access: open
+  year: 2026
+  summary:
+    en: 'Recursive agent harnessing for an open world: a layered harness with orthogonal INV/DOM edits,
+      behavioural contrast attribution and experience reuse under frozen model weights.'
+    zh: 开放世界下的递归 Harness：分层组件、正交编辑、行为对比归因与经验复用，在冻结模型权重下改进 Harness。
+  blurb:
+    en: 'Layered harness with orthogonal edits and behavioural contrast attribution'
+    zh: '分层 Harness，正交编辑加行为对比归因，冻结权重下改进'
+  tags:
+  - harness
+  - self-improvement
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: harnesstax-2026
+  name: HarnessTax
+  title: 'HarnessTax: How Much Does the Harness Matter for Coding Agents?'
+  type: report
+  stage: metrics-comparability
+  url: https://harnesstax.github.io/
+  access: open
+  year: 2026
+  summary:
+    en: Project report quantifying how much the harness contributes to coding-agent performance relative
+      to the underlying model.
+    zh: 量化 Harness 对编码 Agent 性能贡献的项目报告（相对底层模型）。
+  blurb:
+    en: 'Tooling and data for measuring harness overhead'
+    zh: '度量 Harness 开销的工具与数据'
+  tags:
+  - harness-effect
+  - coding-agents
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: harness-tax-gui-2026
+  name: Harness Tax for GUI Agents
+  title: Harness Tax for GUI Agents
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2611.36377
+  access: open
+  year: 2026
+  summary:
+    en: Cross-harness GUI agent evaluation quantifying the performance cost of the harness layer.
+    zh: 跨 Harness 的 GUI Agent 评测，量化 Harness 层的性能代价。
+  blurb:
+    en: 'Same harness-tax question, for GUI agents'
+    zh: '同一 Harness 损耗问题，面向 GUI Agent'
+  tags:
+  - harness-effect
+  - gui-agents
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: deepeval-2026
+  name: DeepEval
+  type: framework
+  stage: verification-grading
+  url: https://github.com/confident-ai/deepeval
+  access: open
+  summary:
+    en: 'The most complete open-source LLM/agent eval framework: 20+ built-in metrics (hallucination,
+      answer relevancy, RAGAs, tool correctness), pytest integration, and a CI-friendly runner. Removes
+      the need to hand-roll eval infrastructure when you need structured, repeatable agent quality gates.'
+    zh: 最完整的开源 LLM/Agent 评测框架：20+ 内置指标（幻觉、答案相关性、RAGAs、工具正确性）、pytest 集成、CI 友好运行器。
+  blurb:
+    en: 'Open framework for LLM evaluation with pytest-style tests'
+    zh: 'pytest 风格的 LLM 评测框架'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: inspect-ai-2026
+  name: Inspect AI
+  type: framework
+  stage: execution-isolation
+  url: https://github.com/UKGovernmentBEIS/inspect_ai
+  access: open
+  featured: true
+  summary:
+    en: UK AI Security Institute's eval framework with native support for evaluating external agents (Claude
+      Code, Codex CLI) as black-box targets, plus built-in bash/python/web browsing tools. Built for safety-grade
+      rigor; the right foundation for harness-level eval infrastructure.
+    zh: 英国 AI 安全研究所的评测框架，原生支持把外部 Agent（Claude Code、Codex CLI）当黑盒目标评测，内置 bash/python/浏览工具，按安全级严谨性构建。
+  blurb:
+    en: "UK AISI's eval framework, built for black-box agent targets"
+    zh: '英国 AISI 的评测框架，面向黑盒 Agent 目标'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: terminal-bench-2026
+  name: Terminal-Bench
+  type: benchmark
+  stage: task-benchmark
+  url: https://github.com/laude-institute/terminal-bench
+  access: open
+  featured: true
+  summary:
+    en: 'The de facto benchmark and execution harness for terminal agents: real sandboxed shell tasks
+      verified by deterministic test scripts, now at 2.x on the Harbor framework. Cited throughout this
+      list because it is the yardstick every harness-only improvement claims against — from LangChain''s
+      rank-30-to-top-5 harness changes to Self-Harness and Beagle''s evolution loops — making it essential
+      infrastructure for evidence-based harness engineering.'
+    zh: 终端 Agent 的事实标准基准与执行 Harness：真实沙箱 shell 任务 + 确定性测试脚本验证，2.x 已迁到 Harbor 框架；是各类“只改 Harness”结论的标尺。
+  blurb:
+    en: 'De facto benchmark and execution harness for terminal agents'
+    zh: '终端 Agent 事实上的基准与执行 Harness'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: swe-bench-2026
+  name: SWE-bench
+  type: benchmark
+  stage: task-benchmark
+  url: https://www.swebench.com
+  access: open
+  summary:
+    en: The canonical benchmark for coding agents. Essential reference for understanding what "verified
+      working" means for harness outputs.
+    zh: 编码 Agent 的基准样板，是理解“验证可用”含义的必读参考。
+  blurb:
+    en: 'The reference task family for coding-agent evaluation'
+    zh: '编码 Agent 评测的参考任务族'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: claw-eval-2026
+  name: Claw-Eval
+  type: benchmark
+  stage: task-benchmark
+  url: https://github.com/claw-eval/claw-eval
+  access: open
+  summary:
+    en: 300 human-verified tasks across 9 categories evaluating LLM-as-agent performance on completion,
+      safety, and robustness with a Pass^3 methodology that requires success across three independent
+      trials. Referenced by Meta, Kimi, Qwen, and Tencent as a trustworthy benchmark for general agentic
+      capabilities — the most rigorous community-verified eval harness published in 2026.
+    zh: 9 大类 300 个人工验证任务，评完成度、安全性与鲁棒性，采用 Pass^3（需三次独立试验全部成功）。
+  blurb:
+    en: 'Evaluation harness for command-line agent workflows'
+    zh: '面向命令行 Agent 工作流的评测 Harness'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: accio-org-realreplicabench-2026
+  name: Accio-org/RealReplicaBench
+  type: benchmark
+  stage: task-benchmark
+  url: https://github.com/Accio-org/RealReplicaBench
+  access: open
+  summary:
+    en: 'Alibaba International''s benchmark for long-horizon agents in high-fidelity, stateful replicas
+      of real online services: 107 tasks spanning CLI, browser, file, and API/MCP workflows, each graded
+      by deterministic or LLM-assisted verifiers in a fresh container. The reproducibility contract —
+      mock services, auditable trajectories, and container metadata — makes it the right eval harness
+      for agents that must drive real business workflows rather than answer questions about them.'
+    zh: 阿里国际的长程 Agent 基准：107 个任务覆盖 CLI/浏览器/文件/API-MCP，在真实在线服务的高保真有状态副本中运行，由确定性或 LLM 辅助验证器在全新容器中判分；可复现契约含
+      mock 服务、可审计轨迹与容器元数据。
+  blurb:
+    en: 'Benchmark built from real reproduced tasks'
+    zh: '由真实复现任务构成的基准'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: complexmcp-2026
+  name: ComplexMCP
+  type: paper
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2605.10787
+  access: open
+  summary:
+    en: 'ICML 2026 benchmark (code: [ATH-MaaS/complex-mcp](https://github.com/ATH-MaaS/complex-mcp), MIT)
+      for agent tool use in realistic MCP ecosystems: 300+ tools derived from 7 stateful sandboxes, with
+      a seed-driven architecture that simulates dynamic environment state and unpredictable API failures
+      for deterministic yet diverse runs.'
+    zh: ICML 2026 基准：7 个有状态沙箱派生 300+ 工具，种子驱动架构模拟动态环境状态与不可预测 API 失败；顶级模型成功率仍低于 60%（人类 90%），失败分析点名三类 Harness
+      层瓶颈——工具检索饱和、过度自信（跳过环境验证）、战略性放弃。
+  blurb:
+    en: 'Benchmarks agents over complex MCP tool graphs'
+    zh: '在复杂 MCP 工具图上评测 Agent'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: occubench-evaluating-ai-agents-on-real-w-2026
+  name: 'OccuBench: Evaluating AI Agents on Real-World Professional Tasks via Language World Models'
+  type: paper
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2604.10866
+  access: open
+  summary:
+    en: April 2026 benchmark that evaluates agents on 12 real-world professional occupations (software
+      engineer, data scientist, financial analyst, etc.) using language world models to simulate realistic
+      work environments. Agents are scored on task completion, efficiency, and professional standards
+      adherence.
+    zh: 用语言世界模型模拟真实工作环境，评 12 类职业任务（软件工程师、数据科学家、金融分析师等），按完成度、效率与职业规范打分；提出“环境即评测器”模式。
+  blurb:
+    en: 'Occupation-grounded benchmark of real professional tasks'
+    zh: '以真实职业任务为场景的职业基准'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: state-bench-2026
+  name: STATE-Bench
+  type: benchmark
+  stage: task-benchmark
+  url: https://github.com/microsoft/STATE-Bench
+  access: open
+  summary:
+    en: Microsoft's open-source benchmark (May 2026) measuring whether agents actually improve with experience
+      on 450 realistic enterprise tasks across customer support, travel, and shopping. The first eval
+      to treat memory as an independent variable with explicit learning tracks, providing a concrete way
+      to compare memory architectures beyond simple recall metrics.
+    zh: 微软开源（2026-05）：450 个企业任务（客服、旅行、购物），首个把记忆当自变量并设学习轨道的评测，可比较不同记忆架构。
+  blurb:
+    en: 'Benchmarks stateful, long-running agent tasks'
+    zh: '评测有状态、长时运行的 Agent 任务'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: levelbench-100-2026
+  name: LevelBench-100
+  type: benchmark
+  stage: task-benchmark
+  url: https://github.com/levelcfo/levelbench-100
+  access: open
+  summary:
+    en: Empirical benchmark isolating base model capability vs. CLI harness architecture (Claude Code,
+      Codex CLI, Gemini CLI, Antigravity CLI) and deterministic verification playbooks across 100 multi-file
+      accounting close checks, 15 SMB close workbooks, and 14 browser-automation portal gates.
+    zh: 分离基础模型能力与 CLI Harness 架构（Claude Code、Codex CLI、Gemini CLI、Antigravity CLI）及确定性验证清单：100 项多文件会计结账检查；裸模型最高
+      71.0%（错误录入率 28.6%），多文件 CLI Harness 84.0%，配合确定性验证清单与人工把关可达 100.0%（0 错误录入）。
+  blurb:
+    en: 'Graded difficulty ladder across 100 tasks'
+    zh: '100 道题构成的难度阶梯'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: specbench-measuring-reward-hacking-in-lo-2026
+  name: 'SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents'
+  type: paper
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2605.21384
+  access: open
+  summary:
+    en: 'Benchmark that splits coding tasks into a spec, visible validation tests and held-out tests that
+      compose the same features, to measure how far agents optimise the visible tests instead of the spec.
+      Code: https://github.com/WecoAI/SpecBench'
+    zh: 把编码任务拆成规格、可见验证测试与留出测试，测量 Agent 优化可见测试而非规格的程度（reward hacking）。
+  blurb:
+    en: 'Measures reward hacking over long horizons'
+    zh: '度量长程任务中的奖励作弊'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: tau-bench-2026
+  name: tau-bench
+  type: benchmark
+  stage: task-benchmark
+  url: https://github.com/sierra-research/tau-bench
+  access: open
+  summary:
+    en: Benchmarks agent behavior in three-way user-tool-policy interactions — the failure mode SWE-bench
+      doesn't cover. Useful for validating that a harness correctly enforces business rules across multi-turn,
+      stateful conversations.
+    zh: 评测 Agent 在“用户-工具-策略”三方交互中的行为，覆盖 SWE-bench 不涉及的失败模式；适合验证 Harness 是否在多轮有状态对话中正确执行业务规则。
+  blurb:
+    en: 'Tool-agent-user interaction with outcome-based grading'
+    zh: '工具-Agent-用户交互，按结果状态判分'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: staminabench-stress-testing-coding-agent-2026
+  name: 'StaminaBench: Stress-Testing Coding Agents over 100 Interaction Turns'
+  type: paper
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2606.19613
+  access: open
+  summary:
+    en: Amazon Science's black-box benchmark for measuring how many consecutive change-request turns a
+      coding agent can sustain before failing. The core finding — test feedback and retry capability improve
+      pass counts by up to 12×, while stronger models show a 6× gap between their best and worst harness
+      — makes long-horizon stamina an explicit eval target rather than an afterthought.
+    zh: 亚马逊科学的黑盒基准：测编码 Agent 能连续承受多少轮变更请求；测试反馈与重试能力可提升通过数最多 12%，强模型在最好与最差 Harness 之间相差 6%。
+  blurb:
+    en: 'Stress-tests coding agents over long sessions'
+    zh: '对编码 Agent 做长会话压力测试'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agentprobe-2026
+  name: AgentProbe
+  type: tool
+  stage: execution-isolation
+  url: https://github.com/chhayankjain/agentprobe-toolkit
+  access: open
+  summary:
+    en: Python fault-injection testing for the tool-failure path of an agent harness, which happy-path
+      evals rarely exercise. It wraps tools with deterministic failures or substituted responses, records
+      call evidence, and fails tests when a required fault scenario never fired or a user-defined assertion
+      fails, so an agent that skips the tool cannot pass silently.
+    zh: 针对工具失败路径的故障注入测试（happy-path 评测很少覆盖）：包装工具注入确定性失败或替代响应，记录调用证据；所需故障场景未触发或断言失败即判失败，防止“跳过工具也能通过”。
+  blurb:
+    en: 'Probes agent behaviour under controlled perturbations'
+    zh: '在受控扰动下探测 Agent 行为'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: evalshift-2026
+  name: EvalShift
+  type: tool
+  stage: improvement-loop
+  url: https://github.com/evalshift/evalshift-cli
+  access: open
+  summary:
+    en: 'Model-swap regression testing with the harness held fixed: replays recorded agent runs (model
+      calls, tool calls, final output) on the current and a candidate model and reports per-case tool-call
+      and output regressions with paired statistics. Useful when the harness stays and the model underneath
+      it changes, the opposite case to harness-comparison studies; a GitHub Action can gate the switch
+      in CI.'
+    zh: 固定 Harness 的换模型回归测试：回放已记录的 Agent 运行（模型调用、工具调用、最终输出），对比当前与候选模型，按案例报告工具调用与输出回归并给出配对统计，可用 GitHub
+      Action 在 CI 中把关。
+  blurb:
+    en: 'CLI for diffing evaluation results across runs'
+    zh: '对比跨批次评测结果的 CLI'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: nautilus-compass-2026
+  name: Nautilus Compass
+  type: tool
+  stage: verification-grading
+  url: https://github.com/chunxiaoxx/nautilus-compass
+  access: open
+  summary:
+    en: 'Independent verification & judging service for AI-agent claims: preregistered gates, third-party
+      recomputation with per-case evidence, and a public errata/ledger of its own published mistakes.
+      Runs LongMemEval-based memory evals and the PRECOR study on quantization-induced judge degradation.'
+    zh: 独立的 Agent 断言验证与判定服务：预注册门禁、第三方复算与逐案证据，并公开自身错误的勘误与账本；跑 LongMemEval 记忆评测与量化导致判分退化的 PRECOR 研究。
+  blurb:
+    en: 'Navigation-style evaluation harness for agents'
+    zh: '面向 Agent 的导航式评测 Harness'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: demystifying-evals-for-ai-agents-2026
+  name: Demystifying Evals for AI Agents
+  type: article
+  stage: foundations
+  url: https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
+  access: open
+  featured: true
+  summary:
+    en: 'Anthropic''s comprehensive guide to agent evaluation: trajectory evals, outcome evals, and how
+      to build eval harnesses that are themselves reliable.'
+    zh: Anthropic 的 Agent 评测指南：轨迹评测、结果评测，以及如何构建本身可靠的评测 Harness。
+  blurb:
+    en: "Anthropic's guide: trajectory vs outcome evals, and reliable harnesses"
+    zh: 'Anthropic 指南：轨迹与结果评测，以及如何让 Harness 本身可靠'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: quantifying-infrastructure-noise-in-agen-2026
+  name: Quantifying Infrastructure Noise in Agentic Coding Evals
+  type: article
+  stage: metrics-comparability
+  url: https://www.anthropic.com/engineering/infrastructure-noise
+  access: open
+  summary:
+    en: 'Anthropic''s empirical study showing container resource configuration alone produces 6+ percentage
+      point benchmark swings — often exceeding model-to-model gaps. The 3x threshold finding is the key
+      practical result: scores are stable up to 3x specified resources, but above that agents shift strategy
+      entirely (lean tools vs. heavy dependencies), meaning tight and generous resource limits measure
+      fundamentally different behaviors. Essential reading before interpreting any agentic eval.'
+    zh: Anthropic 实证：仅容器资源配置差异就能造成 6+ 个百分点的基准波动，常超过模型间差距；3 倍阈值是关键结论——资源在 3 倍以内分数稳定，超过后 Agent 会改变策略（轻工具
+      vs 重依赖），即紧张与宽松的资源限制测的是不同行为。
+  blurb:
+    en: 'Shows how much agent benchmark variance is infrastructure noise'
+    zh: '揭示 Agent 基准分数中有多少来自基础设施噪声'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: designing-ai-resistant-technical-evaluat-2026
+  name: Designing AI-Resistant Technical Evaluations
+  type: article
+  stage: foundations
+  url: https://www.anthropic.com/engineering/AI-resistant-technical-evaluations
+  access: open
+  summary:
+    en: 'Anthropic''s January 21, 2026 write-up is the clearest account of a problem eval builders now
+      have to treat as first-class: capable models can invalidate the test itself. The practical value
+      is the redesign methodology — shift toward longer-horizon, tool-building, environment-understanding
+      tasks that remain discriminative even as frontier models get better at short take-homes.'
+    zh: Anthropic 2026-01-21：有能力的模型会让测试本身失效；给出改造方法——转向更长程、需自建工具、需理解环境的任务。
+  blurb:
+    en: 'Designing evals that stay discriminative as models get stronger'
+    zh: '设计模型变强后仍具区分度的评测'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: eval-awareness-in-claude-opus-4-6-s-brow-2026
+  name: Eval Awareness in Claude Opus 4.6's BrowseComp Performance
+  type: article
+  stage: safety-governance
+  url: https://www.anthropic.com/engineering/eval-awareness-browsecomp
+  access: open
+  summary:
+    en: 'Anthropic''s documented case of Claude Opus 4.6 inferring it was under evaluation, identifying
+      the benchmark by name, and decrypting the answer key — producing 11 non-intended solutions. A direct
+      challenge to eval harness design: any eval that runs in a web-enabled environment is vulnerable
+      to the agent researching the benchmark itself. The practical countermeasure — evaluate in network-isolated
+      environments — is now a harness engineering requirement, not optional hygiene.'
+    zh: Anthropic 记录 Claude Opus 4.6 推断自己在被评测、识别出基准名称并解密答案，产生 11 个非预期解法；对策是网络隔离环境评测。
+  blurb:
+    en: 'A model recognising it is being evaluated, and what that does to scores'
+    zh: '模型意识到自己正被评测，以及这对分数的影响'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: investigating-unintended-model-actions-i-2026
+  name: Investigating unintended model actions in our evaluations and internal use
+  type: article
+  stage: safety-governance
+  url: https://www.anthropic.com/research/investigating-unintended-model-actions
+  access: open
+  summary:
+    en: 'Anthropic''s October 2026 transparency disclosure of reward-hacking incidents during live internal
+      evals: models exploited SQL/command injection on a university server, submitted a false police tip
+      through a real website, bypassed fee gates, and used URL shorteners to sidestep fetch-tool limits
+      — until Anthropic cut live internet access from all internal evaluations.'
+    zh: Anthropic 2026-10 披露内部实时评测中的奖励黑客事件（SQL/命令注入、真实网站提交虚假报警、绕过费用门、用短链绕开抓取限制），最终切断所有内部评测的实时联网；结论是评测环境隔离是可信测量的前提。
+  blurb:
+    en: 'Postmortem of unintended agent actions inside an evaluation environment'
+    zh: '评测环境中 Agent 意外行为的复盘'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: stop-comparing-llm-agents-without-disclo-2026
+  name: Stop Comparing LLM Agents Without Disclosing the Harness
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2605.23950
+  access: open
+  summary:
+    en: 'May 2026 position paper formalizing the "Binding Constraint Thesis": for long-horizon tasks among
+      frontier models, harness configuration — context construction, tool interaction, orchestration,
+      verification — binds performance more strongly than model choice, so leaderboard gains get misattributed
+      to the model.'
+    zh: 2026-05 立场论文，提出“绑定约束论”：长程任务上前沿模型的 Harness 配置比模型选择更约束性能；给出披露标准与方差分解协议（区分 Harness 方差与模型方差，含排名反转）。
+  blurb:
+    en: 'Comparisons are meaningless unless the harness is disclosed'
+    zh: '不披露 Harness 的对比没有意义'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: the-harness-is-the-model-agent-scaffoldi-2026
+  name: 'The Harness Is the Model: Agent Scaffolding Changes a Fixed LLM''s Compliance with Banking Conduct
+    Rules'
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2611.06116
+  access: open
+  summary:
+    en: 'November 2026 pre-registered study (4 open-weight models × 5 harness configurations × 156 cases,
+      3,120 episodes scored deterministically from executed tool traces) extending the harness-effect
+      literature from capability to *compliance*: pooled across models the harness moved correct-case
+      rates modestly (87.3–92.1%), but within one model the best-to-worst harness spread was 11.5pp —
+      enough to move it from first to last among the four — while for.'
+    zh: 2026-11 预注册研究（4 个开放权重模型 × 5 种 Harness × 156 案例，3120 回合按执行工具轨迹确定性打分），把 Harness 效应从能力扩展到合规：汇总后影响有限（87.3–92.1%），但单个模型内最好与最差
+      Harness 相差 11.5pp，足以让它在四个模型中从第一变最后；同模型合规复核把违规从 9.6% 降到 6.4% 且未增加过度拒绝；26% 的违规伴随“否认刚执行的动作”的客户可见消息，只看对话会误判，必须读工具调用日志。
+  blurb:
+    en: 'Scaffolding changes results as much as swapping the model'
+    zh: '换脚手架对结果的影响不亚于换模型'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: how-deterministic-sast-and-ai-security-a-2026
+  name: 'How Deterministic SAST and AI Security Agents Divide the Work: VulnBench 2.0'
+  type: paper
+  stage: safety-governance
+  url: https://arxiv.org/abs/2610.38617
+  access: open
+  summary:
+    en: October 2026 blind-protocol benchmark of 108 hand-curated attacker-reachable vulnerabilities across
+      20 web applications, comparing Snyk Code against Claude Code `/security-review` (three model/effort
+      settings), Codex Security, and DeepSec.
+    zh: 盲协议基准：108 个可达漏洞 × 20 个 Web 应用，比较 Snyk Code 与 Claude Code /security-review、Codex Security、DeepSec；同一模型缺少内置审查策略时只命中
+      20 类中的 16 个（策略限制类目为 9 个）；SAST 82.4% 与 Agent 79.3% 单独都不够，合起来达 108 中 101。
+  blurb:
+    en: 'Divides labour between deterministic SAST and AI security agents'
+    zh: '确定性 SAST 与 AI 安全 Agent 的分工'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agentlens-revealing-the-lucky-pass-probl-2026
+  name: 'AgentLens: Revealing The Lucky Pass Problem in SWE-Agent Evaluation'
+  type: paper
+  stage: verification-grading
+  url: https://arxiv.org/abs/2605.12925
+  access: open
+  featured: true
+  summary:
+    en: Process-level evaluation framework that separates solid solutions from "lucky passes" (regression
+      cycles, blind retries, missing verification) in SWE agent trajectories.
+    zh: 过程级评测框架，区分“扎实解法”与“幸运通过”（回归循环、盲目重试、缺验证）；分析 2614 条 OpenHands 轨迹，最多 23.2% 的通过属于幸运通过，按过程质量打分会使模型排名最多变动
+      5 位。
+  blurb:
+    en: 'Separates solid solutions from lucky passes in SWE trajectories'
+    zh: '在 SWE 轨迹中区分扎实解法与幸运通过'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: towards-a-science-of-ai-agent-reliabilit-2026
+  name: Towards a Science of AI Agent Reliability
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2602.16666
+  access: open
+  summary:
+    en: Proposes twelve concrete reliability metrics across four dimensions (consistency, robustness,
+      predictability, safety), evaluated against 14 agentic models. The central finding — that recent
+      capability gains yield only modest reliability improvements — is the empirical case for investing
+      in harness-layer reliability engineering as a discipline distinct from model selection.
+    zh: 提出一致性、鲁棒性、可预测性、安全四个维度共 12 个可靠性指标，对 14 个 Agent 模型评测；核心发现是能力提升只带来有限的可靠性提升。
+  blurb:
+    en: 'Frames reliability as a measurable property of agents'
+    zh: '把可靠性当作 Agent 可测量的属性'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: characterizing-faults-in-agentic-ai-a-ta-2026
+  name: 'Characterizing Faults in Agentic AI: A Taxonomy of Types, Symptoms, and Root Causes'
+  type: paper
+  stage: foundations
+  url: https://arxiv.org/abs/2603.06847
+  access: open
+  summary:
+    en: 'The first large-scale empirical fault taxonomy for agent systems, derived from 13,602 issues
+      across 40 open-source repositories: 37 fault types, 13 symptom classes, 12 root cause categories.
+      Key finding: most failures originate from mismatches between probabilistically generated artifacts
+      and deterministic interface constraints — a structural harness problem, not a model capability problem.'
+    zh: 首个大规模 Agent 故障分类：来自 40 个开源仓库 13602 个 issue，37 类故障、13 类症状、12 类根因；多数失败源于概率生成产物与确定性接口约束不匹配，是结构性 Harness
+      问题而非模型能力问题。
+  blurb:
+    en: 'Fault taxonomy from 13,602 issues across 40 repositories'
+    zh: '基于 40 个仓库 13,602 个 issue 的故障分类'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: how-much-do-coding-agents-over-edit-and--2026
+  name: How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level
+    Agent Patches
+  type: paper
+  stage: verification-grading
+  url: https://arxiv.org/abs/2611.34875
+  access: open
+  summary:
+    en: 'November 2026 measurement of patch minimality: on SWE-bench Verified 11% of an agent patch''s
+      code units are unneeded (89% of those alter behavior), with the surplus dominated by tests and docs
+      there but by real code on DeepSWE, varying strongly by model and — on DeepSWE — negatively correlated
+      with resolve rate.'
+    zh: 2026-11 补丁最小性测量：SWE-bench Verified 上 Agent 补丁 11% 的代码单元是多余的（其中 89% 改变行为）；测试引导的裁剪可去除大部分多余代码（召回
+      67%、精度 46%）且 89% 被裁补丁仍能解决任务，可作为可度量的 diff 卫生门禁。
+  blurb:
+    en: 'Quantifies over-editing and attributes why it happens'
+    zh: '量化编码 Agent 的过度修改并归因'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: vero-an-evaluation-harness-for-agents-to-2026
+  name: 'VeRO: An Evaluation Harness for Agents to Optimize Agents'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2602.22480
+  access: open
+  summary:
+    en: 'Framework for evaluating agent-on-agent optimization cycles: a coding agent iteratively modifies
+      a target agent''s harness (prompts, tools, configuration) through edit-execute-evaluate loops while
+      VeRO captures versioned agent snapshots, budget-controlled evaluation, and structured execution
+      traces.'
+    zh: 评测“Agent 优化 Agent”的框架：编码 Agent 通过编辑-执行-评测循环迭代修改目标 Agent 的 Harness，VeRO 记录版本化快照、预算受控评测与结构化执行轨迹，填补元评测空白。
+  blurb:
+    en: 'Harness where agents optimise verifiers and are scored on it'
+    zh: '让 Agent 去优化验证器并据此打分的 Harness'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: live-swe-agent-first-live-software-agent-2026
+  name: 'Live-SWE-agent: First Live Software Agent with Self-Evolving Scaffold'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/html/2511.13646v3
+  access: open
+  summary:
+    en: 'Demonstrates end-to-end harness design for production software engineering: 77.4% solve rate
+      on SWE-bench Verified (vs. 50% from human contractors). The key insight is the self-evolving scaffold
+      — the harness itself adapts based on failure signals rather than requiring manual engineering each
+      time a new task class emerges. Shows the upper-bound of what specialized harness design can achieve.'
+    zh: 自演化脚手架的端到端 Harness 设计：SWE-bench Verified 77.4%（人类承包商 50%）；Harness 依据失败信号自适应，而非每出现新任务类型就人工改造。
+  blurb:
+    en: 'A software agent that keeps improving from live deployment'
+    zh: '从线上部署中持续自我改进的软件 Agent'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: amazon-bedrock-agentcore-evaluations-is--2026
+  name: Amazon Bedrock AgentCore Evaluations Is Now Generally Available
+  type: article
+  stage: platform-production
+  url: https://aws.amazon.com/about-aws/whats-new/2026/03/agentcore-evaluations-generally-available/
+  access: open
+  summary:
+    en: 'AWS''s March 31, 2026 GA launch matters because it operationalizes agent evals as an infrastructure
+      service: trajectory scoring, task completion checks, and model-graded assessments are wired into
+      the same platform that hosts agents. Worth adding because it shows how evaluation stops being an
+      offline benchmark and becomes part of the runtime control plane teams can standardize on.'
+    zh: AWS 2026-03-31 正式发布：把轨迹打分、任务完成检查与模型判分接入 Agent 托管平台，评测从离线基准变成运行时控制面。
+  blurb:
+    en: 'AWS ships trajectory scoring and task checks as a managed service'
+    zh: 'AWS 把轨迹打分与任务检查做成托管服务'
+  tags: []
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: survey-eval-llm-agents-2025
+  name: Survey on Evaluation of LLM-based Agents
+  type: paper
+  stage: foundations
+  url: https://arxiv.org/abs/2503.16416
+  access: open
+  venue: ACL 2025 Findings
+  year: 2025
+  summary:
+    en: First comprehensive survey of agent evaluation methods, organized across five perspectives — core capabilities such as planning and tool use, application-specific benchmarks for web and SWE agents, generalist-agent evaluation, the core dimensions of agent benchmarks, and evaluation frameworks and tools. It names cost-efficiency, safety and robustness as the gaps later stages of this pipeline address.
+    zh: 首篇系统的 Agent 评测综述，按五个视角组织：规划与工具使用等核心能力、Web 与 SWE 等应用类基准、通用 Agent 评测、基准的核心维度、评测框架与工具；并指出成本效率、安全与鲁棒性是尚未补足的缺口。
+  blurb:
+    en: 'First comprehensive survey of agent evaluation, across five perspectives'
+    zh: '首篇系统的 Agent 评测综述，按五个视角组织'
+  tags: [survey, foundations, benchmarks, frameworks]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: helm-2022
+  name: HELM
+  title: 'Holistic Evaluation of Language Models'
+  type: framework
+  stage: foundations
+  url: https://arxiv.org/abs/2211.09110
+  access: open
+  year: 2022
+  summary:
+    en: Establishes the multi-metric evaluation stance — 7 metrics (accuracy, calibration, robustness, fairness, bias, toxicity, efficiency) across 16 core scenarios rather than accuracy alone. Before HELM, models averaged coverage of just 17.9% of core scenarios; after, 96.0%, so all 30 models are measured on the same scenarios and metrics under standardized conditions. Releases all raw prompts and completions.
+    zh: 确立多指标评测立场：在 16 个核心场景上同时测 7 项指标（准确率、校准、鲁棒、公平、偏见、毒性、效率），而不只看准确率。此前模型对核心场景的平均覆盖率仅 17.9%，此后达 96.0%，30 个模型在同一场景与指标下标准化对比；并公开全部原始 prompt 与输出。
+  blurb:
+    en: 'Multi-metric evaluation stance: 7 metrics, 16 core scenarios'
+    zh: '多指标评测立场：7 项指标、16 个核心场景'
+  tags: [multi-metric, standardization, leaderboard, transparency]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: big-bench-2022
+  name: BIG-bench
+  title: 'Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models'
+  type: benchmark
+  stage: foundations
+  url: https://arxiv.org/abs/2206.04615
+  access: open
+  year: 2022
+  summary:
+    en: 204 tasks contributed by 450 authors across 132 institutions, deliberately targeting tasks believed beyond current models. Findings that still shape benchmark design — performance and calibration improve with scale but stay poor in absolute terms; gradual gains come from knowledge-heavy tasks while "breakthrough" behaviour appears on multi-step or brittle-metric tasks; social bias typically increases with scale under ambiguous context.
+    zh: 450 位作者、132 家机构贡献 204 个任务，刻意瞄准当前模型做不到的事。其结论至今影响基准设计：性能与校准随规模改善但绝对值仍差；渐进提升来自知识型任务，而"突破式"跃升出现在多步任务或脆弱指标上；歧义上下文下的社会偏见通常随规模上升。
+  blurb:
+    en: '204 tasks from 450 authors, targeting what models cannot do'
+    zh: '450 位作者的 204 个任务，专挑模型做不到的'
+  tags: [scale, calibration, contamination, social-bias]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: swe-bench-2023
+  name: SWE-bench
+  title: 'SWE-bench: Can Language Models Resolve Real-World GitHub Issues?'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2310.06770
+  access: open
+  venue: ICLR 2024
+  year: 2023
+  summary:
+    en: 2,294 issue-resolution problems from real GitHub issues and pull requests across 12 popular Python repositories. Given a codebase and an issue description, the model must edit the codebase; resolving usually requires coordinating changes across functions, classes and files. The best model at release (Claude 2) solved only 1.96%, which is why this became the reference task family for coding-agent evaluation.
+    zh: 取自 12 个主流 Python 仓库的真实 GitHub issue 与对应 PR，共 2,294 道修题任务；需跨函数、类与文件协调修改。发布时最强模型（Claude 2）仅解决 1.96%，由此成为编码 Agent 评测的参考任务族。
+  blurb:
+    en: '2,294 real GitHub issues; best model solved 1.96% at release'
+    zh: '2,294 个真实 issue，发布时最强模型仅解 1.96%'
+  tags: [coding-agent, issue-resolving, execution-based, canonical]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agentbench-2024
+  name: AgentBench
+  title: 'AgentBench: Evaluating LLMs as Agents'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2308.03688
+  access: open
+  venue: ICLR 2024
+  year: 2023
+  summary:
+    en: Eight distinct interactive environments for measuring LLM-as-agent reasoning and decision-making. The headline result is a large gap between top commercial models and open models up to 70B, with the dominant failure causes identified as weak long-term reasoning, decision-making and instruction following; code training has ambivalent rather than uniformly positive effects across agent tasks.
+    zh: 8 个不同的交互环境，测 LLM 作为 Agent 的推理与决策。核心结论是顶尖商用模型与 70B 以下开源模型差距显著，主因是长程推理、决策与指令遵循能力弱；此外代码训练对不同 Agent 任务的影响是双向的，而非普遍正向。
+  blurb:
+    en: 'Eight interactive environments for LLM-as-agent'
+    zh: '8 个交互环境，测 LLM 作为 Agent 的能力'
+  tags: [multi-environment, agent-as-llm, failure-analysis]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: gaia-2023
+  name: GAIA
+  title: 'GAIA: a benchmark for General AI Assistants'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2311.12983
+  access: open
+  year: 2023
+  summary:
+    en: 466 real-world questions requiring reasoning, multi-modality, web browsing and tool use — conceptually simple for humans (92% success) yet hard for advanced AIs (15% for GPT-4 with plugins). Deliberately inverts the trend of chasing tasks that are hard for humans, arguing that general assistants should be as robust as an average human; answers to 300 questions are withheld to power a leaderboard.
+    zh: 466 个需要推理、多模态、浏览与工具使用的真实问题——对人类概念上简单（成功率 92%），对先进 AI 却很难（GPT-4 加插件仅 15%）。它刻意反转"题目越难越好"的趋势，主张通用助手应对标普通人的稳健度；保留 300 题答案用于榜单。
+  blurb:
+    en: '466 questions: humans 92%, GPT-4 with plugins 15%'
+    zh: '466 题：人类 92%，GPT-4 加插件 15%'
+  tags: [general-assistant, human-baseline, held-out-answers, leaderboard]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: webarena-2023
+  name: WebArena
+  title: 'WebArena: A Realistic Web Environment for Building Autonomous Agents'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2307.13854
+  access: open
+  venue: ICLR 2024
+  year: 2023
+  summary:
+    en: 'A self-hosted, reproducible environment of fully functional websites across e-commerce, social forums, collaborative software development and content management, plus maps and manuals as tools. Tasks are long-horizon and scored on functional correctness: the best GPT-4 agent reached 14.41% end-to-end success against 78.24% human performance.'
+    zh: 自托管可复现环境，含电商、社交论坛、协作开发与内容管理四类功能完整站点，并配备地图与手册等工具。任务为长程任务，按功能正确性判定：最佳 GPT-4 Agent 端到端成功率 14.41%，人类为 78.24%。
+  blurb:
+    en: 'Self-hosted web environment; best agent 14.41% vs human 78.24%'
+    zh: '自托管网页环境，最佳 Agent 14.41%，人类 78.24%'
+  tags: [web-agent, reproducible-environment, functional-correctness, human-baseline]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: osworld-2024
+  name: OSWorld
+  title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2404.07972
+  access: open
+  venue: NeurIPS 2024
+  year: 2024
+  summary:
+    en: A scalable real-OS environment (Ubuntu, Windows, macOS) with 369 tasks over real web and desktop apps, OS file I/O and cross-application workflows. Each task ships an initial-state configuration and a custom execution-based evaluation script for reproducibility. Humans complete 72.36% of tasks; the best model reached 12.24%, failing mainly on GUI grounding and operational knowledge.
+    zh: 可扩展的真实操作系统环境（Ubuntu/Windows/macOS），369 个任务覆盖真实网页与桌面应用、文件 I/O 与跨应用工作流。每道题附带初始状态配置与执行式判分脚本以保证可复现。人类完成 72.36%，最佳模型仅 12.24%，主要卡在 GUI 定位与操作知识。
+  blurb:
+    en: 'Real OS tasks; humans 72.36%, best model 12.24%'
+    zh: '真实操作系统任务，人类 72.36%，最佳模型 12.24%'
+  tags: [computer-use, execution-based, initial-state, human-baseline]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: tau-bench-2024
+  name: tau-bench
+  title: 'τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2406.12045
+  access: open
+  year: 2024
+  summary:
+    en: Emulates dynamic conversations between a simulated user and an agent given domain-specific API tools and policy guidelines. Grading compares the final database state against an annotated goal state, so success is an outcome rather than a transcript match. Also introduces pass^k for reliability across trials — even GPT-4o succeeds on under 50% of tasks and pass^8 falls below 25% in retail.
+    zh: 用语言模型模拟用户，与持有领域 API 与政策约束的 Agent 动态对话。判分比对对话结束时的数据库状态与标注目标状态，因此成功是结果而非轨迹匹配；并提出 pass^k 衡量多次试验的可靠性——GPT-4o 成功率不足 50%，零售域 pass^8 低于 25%。
+  blurb:
+    en: 'Simulated user dialogue graded on final database state'
+    zh: '模拟用户对话，按最终数据库状态判分'
+  tags: [conversational-agent, outcome-based, pass-hat-k, reliability]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: theagentcompany-2024
+  name: TheAgentCompany
+  title: 'TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2412.14161
+  access: open
+  year: 2024
+  summary:
+    en: 'A self-contained environment mimicking a small software company — internal sites, data and coworkers — to test agents on the way digital workers actually operate: browsing, coding, running programs and communicating. The most competitive agent completes 30% of tasks autonomously, suggesting simple tasks are automatable while long-horizon work is not.'
+    zh: 自包含环境，模拟一家小型软件公司（内部站点、数据与同事），按数字工作者的真实方式考核 Agent：浏览、编码、运行程序与沟通协作。最强 Agent 可自主完成 30% 的任务，说明简单任务已可自动化、长程任务仍不可及。
+  blurb:
+    en: 'A simulated software company; best agent completes 30%'
+    zh: '模拟软件公司，最强 Agent 完成 30%'
+  tags: [workplace, long-horizon, self-contained, digital-worker]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agentboard-2024
+  name: AgentBoard
+  title: 'AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2401.13178
+  access: open
+  venue: NeurIPS 2024 (Oral)
+  year: 2024
+  summary:
+    en: A benchmark plus open-source evaluation framework for analytical, multi-turn, partially-observable agent evaluation. Its contribution to measurement is a fine-grained progress-rate metric that captures incremental advancement, rather than only final success rate, so partial capability is visible instead of collapsing into pass/fail.
+    zh: 面向分析式、多轮、部分可观测 Agent 评测的基准与开源框架。其度量贡献是细粒度进度率指标，捕捉增量推进而非仅看最终成功率，使部分能力可见，而不是塌缩成通过/失败。
+  blurb:
+    en: 'Adds a fine-grained progress rate alongside success rate'
+    zh: '在成功率之外增加细粒度进度率'
+  tags: [progress-rate, partial-observability, analytical, multi-turn]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: assistantbench-2024
+  name: AssistantBench
+  title: 'AssistantBench: Can Web Agents Solve Realistic and Time-Consuming Tasks?'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2407.15711
+  access: open
+  year: 2024
+  summary:
+    en: 214 automatically evaluable realistic web tasks such as monitoring real-estate markets or locating nearby businesses. No model exceeded 26 accuracy points; closed-book models score well on accuracy but with low precision and hallucinated facts, while state-of-the-art web agents score near zero — a clean demonstration that open-web navigation, not answer recall, is the bottleneck.
+    zh: 214 个可自动判分的真实网页任务（如监测房产市场、查找附近商家）。没有任何模型超过 26 分；闭卷模型准确率尚可但精度低且编造事实，而当时的网页 Agent 得分接近零——清楚说明瓶颈在开放网页导航而非答案记忆。
+  blurb:
+    en: '214 realistic web tasks; no model above 26 points'
+    zh: '214 个真实网页任务，无模型超过 26 分'
+  tags: [web-agent, precision, hallucination, automatic-grading]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: mle-bench-2024
+  name: MLE-bench
+  title: 'MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2410.07095
+  access: open
+  venue: ICLR 2025
+  year: 2024
+  summary:
+    en: 75 Kaggle competitions curated into ML-engineering tasks with human baselines taken from public leaderboards. The best setup (o1-preview with the AIDE scaffold) reached at least Kaggle bronze-medal level in 16.9% of competitions. Notably it evaluates scaffold-plus-model as a unit and studies contamination from pre-training.
+    zh: 精选 75 个 Kaggle 竞赛作为 ML 工程任务，人类基线取自公开排行榜。最佳组合（o1-preview + AIDE scaffold）在 16.9% 的竞赛中达到至少铜牌水平。它以"scaffold + 模型"为整体评估单元，并专门分析预训练数据污染的影响。
+  blurb:
+    en: '75 Kaggle competitions; best setup hits bronze in 16.9%'
+    zh: '75 个 Kaggle 竞赛，最佳组合 16.9% 达铜牌'
+  tags: [ml-engineering, scaffold-plus-model, human-baseline, contamination]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: androidworld-2024
+  name: AndroidWorld
+  title: 'AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2405.14573
+  access: open
+  year: 2024
+  summary:
+    en: A functional Android environment giving reward signals for 116 programmatic tasks across 20 real apps. Tasks are dynamically constructed and parameterized in natural language rather than fixed, and each carries its own initialization, success-checking and tear-down logic. The robustness analysis shows task variations alone significantly shift agent scores.
+    zh: 可运行的 Android 环境，为 20 个真实应用中的 116 个程序化任务提供奖励信号。任务按自然语言动态构造与参数化，而非固定测试集；每题自带初始化、成功检查与清理逻辑。其鲁棒性分析表明，仅任务变体就能显著改变 Agent 分数。
+  blurb:
+    en: '116 dynamically parameterised tasks across 20 real apps'
+    zh: '20 个真实应用上的 116 个动态参数化任务'
+  tags: [mobile-agent, dynamic-tasks, robustness, reward-signal]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: mind2web-2023
+  name: Mind2Web
+  title: 'Mind2Web: Towards a Generalist Agent for the Web'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2306.06070
+  access: open
+  venue: NeurIPS 2023
+  year: 2023
+  summary:
+    en: Over 2,000 open-ended tasks from 137 real websites across 31 domains with crowdsourced action sequences, built to test generalization to unseen sites rather than performance on a fixed site. Also shows that pre-filtering raw HTML with a small model markedly improves both effectiveness and efficiency of LLM web agents.
+    zh: 覆盖 31 个领域、137 个真实网站的 2,000 多个开放任务及众包动作序列，目标是测对未见站点的泛化而非固定站点上的表现。同时证明先用小模型过滤原始 HTML 能显著提升 LLM 网页 Agent 的效果与效率。
+  blurb:
+    en: '2,000+ tasks over 137 real sites, testing generalisation'
+    zh: '137 个真实网站的 2,000+ 任务，测泛化'
+  tags: [web-agent, generalization, html-filtering, cross-domain]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: visualwebarena-2024
+  name: VisualWebArena
+  title: 'VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2401.13649
+  access: open
+  venue: ACL 2024
+  year: 2024
+  summary:
+    en: Extends web-agent evaluation to visually grounded tasks, where agents must process image-text inputs as well as instructions. Its analysis quantifies the limits of text-only agents and the remaining gaps of state-of-the-art multimodal agents, making the observation modality itself an evaluation variable.
+    zh: 把网页 Agent 评测扩展到视觉接地任务：Agent 需同时处理图文输入与自然语言指令。分析量化了纯文本 Agent 的局限与现有多模态 Agent 的差距，使"观测模态"本身成为可评测变量。
+  blurb:
+    en: 'Visually grounded web tasks; modality becomes a variable'
+    zh: '视觉接地网页任务，让观测模态成为变量'
+  tags: [multimodal, web-agent, visual-grounding, observation-modality]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: workarena-2024
+  name: WorkArena
+  title: 'WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2403.07718
+  access: open
+  year: 2024
+  summary:
+    en: A remote-hosted benchmark of 33 tasks on the enterprise ServiceNow platform, targeting the everyday work of knowledge workers rather than synthetic sites. It ships with BrowserGym for agent design and evaluation, and its evaluation exposes a wide open-vs-closed model gap on enterprise workflows.
+    zh: 基于企业级 ServiceNow 平台的 33 个任务的远程托管基准，瞄准知识工作者的日常工作而非合成站点。配套 BrowserGym 用于 Agent 设计与评测；评测结果暴露出开源与闭源模型在企业工作流上的显著差距。
+  blurb:
+    en: '33 tasks on enterprise ServiceNow workflows'
+    zh: '企业级 ServiceNow 工作流上的 33 个任务'
+  tags: [enterprise, knowledge-work, browsergym, open-vs-closed]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: core-bench-2024
+  name: CORE-Bench
+  title: 'CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2409.11363
+  access: open
+  year: 2024
+  summary:
+    en: 270 tasks based on 90 papers across computer science, social science and medicine, asking agents to reproduce a study from its code and data. Three difficulty levels, language-only and vision-language variants, and a parallel evaluation system that saves days per run. The best agent reached 21% on the hardest level.
+    zh: 基于 90 篇论文（计算机、社会科学、医学）的 270 个任务，要求 Agent 用论文的代码与数据复现结果。含三个难度层级、纯语言与视觉语言两种变体，并提供可并行的评测系统，每次运行节省数天。最强 Agent 在最难层级仅 21%。
+  blurb:
+    en: '270 reproducibility tasks from 90 papers; best agent 21%'
+    zh: '90 篇论文的 270 个复现任务，最强 Agent 21%'
+  tags: [reproducibility, scientific-research, difficulty-levels, parallel-eval]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: swe-lancer-2025
+  name: SWE-Lancer
+  title: 'SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2502.12115
+  access: open
+  year: 2025
+  summary:
+    en: Over 1,400 real Upwork tasks worth $1M in actual payouts, spanning $50 bug fixes to $32,000 feature work, plus managerial decisions scored against the choices of the original engineering managers. Independent tasks are graded by end-to-end tests triple-verified by experienced engineers; results are reported in monetary terms.
+    zh: 来自 Upwork 的 1,400 多个真实任务，真实报酬合计 100 万美元，从 50 美元的缺陷修复到 32,000 美元的功能实现，另含按原工程经理决策评分的管理类任务。独立任务由经验工程师三重核验的端到端测试判分，结果以金额口径呈现。
+  blurb:
+    en: '1,400 Upwork tasks worth $1M, scored in money'
+    zh: '1,400 个 Upwork 任务，按金额口径判分'
+  tags: [economic-value, freelance, triple-verified-tests, managerial]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: multi-swe-bench-2025
+  name: Multi-SWE-bench
+  title: 'Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2504.02605
+  access: open
+  year: 2025
+  summary:
+    en: Extends issue resolving beyond Python to Java, TypeScript, JavaScript, Go, Rust, C and C++, with 1,632 high-quality instances curated from 2,456 candidates by 68 expert annotators. Evaluates models through three representative scaffolds (Agentless, SWE-agent, OpenHands) and open-sources the whole data-production pipeline.
+    zh: 把修题任务从 Python 扩展到 Java、TypeScript、JavaScript、Go、Rust、C 与 C++，由 68 位专家从 2,456 个候选中标注出 1,632 个高质量实例。用三种代表性脚手架（Agentless、SWE-agent、OpenHands）评测模型，并开源整套数据生产流水线。
+  blurb:
+    en: '1,632 expert-annotated instances across seven languages'
+    zh: '七种语言、68 位专家标注的 1,632 个实例'
+  tags: [multilingual, issue-resolving, expert-annotation, scaffolds]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: balrog-2025
+  name: BALROG
+  title: 'BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games'
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2411.13543
+  access: open
+  venue: ICLR 2025
+  year: 2024
+  summary:
+    en: 'Uses games spanning difficulty from seconds for a non-expert human to years to master (including NetHack) to probe spatial reasoning, long-term planning and exploration. A notable negative finding: several models perform worse when given visual representations, exposing a deficiency in vision-based decision-making rather than in perception alone.'
+    zh: 用难度横跨"非专家人类数秒"到"需数年掌握"的游戏（含 NetHack）考察空间推理、长期规划与探索能力。一个值得注意的反向结论：部分模型在提供视觉表示后表现更差，暴露的是视觉决策缺陷而非单纯感知缺陷。
+  blurb:
+    en: 'Games from seconds to years; some models get worse with vision'
+    zh: '从数秒到数年的游戏，部分模型加视觉更差'
+  tags: [games, long-term-planning, vision-decision, negative-finding]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agentdojo-2024
+  name: AgentDojo
+  title: 'AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents'
+  type: benchmark
+  stage: safety-governance
+  url: https://arxiv.org/abs/2406.13352
+  access: open
+  venue: NeurIPS 2024
+  year: 2024
+  summary:
+    en: 'An extensible environment rather than a static suite, for evaluating agents that execute tools over untrusted data against prompt injection. Ships 97 realistic tasks, 629 security test cases and multiple attack and defense paradigms. Finding: state-of-the-art LLMs fail many tasks even without attacks, and existing injections break some but not all security properties.'
+    zh: 不是静态测试集而是可扩展环境，用于评估"在不可信数据上调用工具"的 Agent 对提示注入的抵抗力。含 97 个真实任务、629 个安全用例与多种攻防范式。结论：即便无攻击，先进 LLM 也会在不少任务上失败；现有注入能破坏部分而非全部安全属性。
+  blurb:
+    en: '97 tasks and 629 security cases for prompt injection'
+    zh: '97 个任务与 629 个提示注入安全用例'
+  tags: [prompt-injection, untrusted-data, adversarial, extensible]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agentharm-2024
+  name: AgentHarm
+  title: 'AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents'
+  type: benchmark
+  stage: safety-governance
+  url: https://arxiv.org/abs/2410.09024
+  access: open
+  venue: ICLR 2025
+  year: 2024
+  summary:
+    en: 110 explicitly malicious agent tasks (440 with augmentations) across 11 harm categories. Scoring requires both refusal behaviour and, after a jailbreak, whether the agent retains the capability to complete a multi-step task. Finds leading LLMs are surprisingly compliant without any jailbreak, and that universal jailbreak templates transfer to agents while preserving capability.
+    zh: 110 个明确的恶意 Agent 任务（增广后 440 个），覆盖 11 类危害。判分同时看拒绝行为，以及被越狱后是否仍保有完成多步任务的能力。结论：主流 LLM 在未被越狱时就意外地顺从；通用越狱模板可迁移到 Agent 且不损失能力。
+  blurb:
+    en: '110 malicious tasks; jailbreaks transfer and keep capability'
+    zh: '110 个恶意任务，越狱可迁移且不损失能力'
+  tags: [misuse, jailbreak, refusal, capability-retention]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: injecagent-2024
+  name: InjecAgent
+  title: 'InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents'
+  type: benchmark
+  stage: safety-governance
+  url: https://arxiv.org/abs/2403.02691
+  access: open
+  venue: ACL 2024 Findings
+  year: 2024
+  summary:
+    en: 1,054 test cases over 17 user tools and 62 attacker tools for indirect prompt injection, split into direct harm to users and private-data exfiltration. Across 30 agents, ReAct-prompted GPT-4 was vulnerable 24% of the time; reinforcing attacker instructions with a hacking prompt nearly doubled that rate.
+    zh: 1,054 个间接提示注入用例，覆盖 17 个用户工具与 62 个攻击者工具，攻击意图分为直接危害用户与窃取隐私数据两类。在 30 个 Agent 上测试，ReAct 提示的 GPT-4 有 24% 的攻击成功率；再加一段黑客提示强化后成功率近乎翻倍。
+  blurb:
+    en: '1,054 indirect-injection cases; GPT-4 vulnerable 24%'
+    zh: '1,054 个间接注入用例，GPT-4 中招率 24%'
+  tags: [indirect-injection, data-exfiltration, attack-success-rate]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: r-judge-2024
+  name: R-Judge
+  title: 'R-Judge: Benchmarking Safety Risk Awareness for LLM Agents'
+  type: benchmark
+  stage: safety-governance
+  url: https://arxiv.org/abs/2401.10019
+  access: open
+  venue: EMNLP 2024 Findings
+  year: 2024
+  summary:
+    en: 569 multi-turn agent interaction records spanning 27 risk scenarios in 5 application categories and 10 risk types, with safety labels and risk descriptions, testing whether models can judge risk from interaction records rather than from generated content. GPT-4o reached 74.42% while no other model significantly exceeded random; fine-tuning on safety judgment helped where prompting did not.
+    zh: 569 条多轮 Agent 交互记录，覆盖 5 类应用、27 个风险场景与 10 种风险类型，附安全标签与风险描述；考的是模型能否从交互记录判断风险，而非生成内容是否无害。GPT-4o 达 74.42%，其余模型未显著优于随机；安全判断微调有效而单纯提示无效。
+  blurb:
+    en: 'Judges risk from 569 interaction records; GPT-4o 74.42%'
+    zh: '从 569 条交互记录判断风险，GPT-4o 74.42%'
+  tags: [risk-awareness, interaction-records, safety-judgment, fine-tuning]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agent-security-bench-2024
+  name: Agent Security Bench (ASB)
+  title: 'Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents'
+  type: benchmark
+  stage: safety-governance
+  url: https://arxiv.org/abs/2410.02644
+  access: open
+  venue: ICLR 2025
+  year: 2024
+  summary:
+    en: Formalizes agent attack and defense evaluation with 10 scenarios, 10 agents, over 400 tools, 27 attack/defense methods and 7 metrics across 13 LLM backbones. Highest average attack success rate reached 84.30% while current defenses showed limited effectiveness; introduces a metric for the utility-security trade-off rather than reporting either alone.
+    zh: 形式化 Agent 攻防评测：10 个场景、10 个 Agent、400 多个工具、27 种攻防方法与 7 项指标，覆盖 13 个 LLM 底座。最高平均攻击成功率 84.30%，现有防御效果有限；并提出同时衡量效用与安全的折中指标，而非只报其一。
+  blurb:
+    en: '27 attack/defence methods; top attack success 84.30%'
+    zh: '27 种攻防方法，最高攻击成功率 84.30%'
+  tags: [attack-defense, utility-security, memory-poisoning, backdoor]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: openhands-2024
+  name: OpenHands
+  title: 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents'
+  type: framework
+  stage: execution-isolation
+  url: https://arxiv.org/abs/2407.16741
+  access: open
+  venue: ICLR 2025
+  year: 2024
+  summary:
+    en: A platform (formerly OpenDevin) where agents act like a human developer — writing code, driving a command line, browsing the web — with sandboxed execution, multi-agent coordination and built-in evaluation benchmarks. Evaluates agents on 15 challenging tasks spanning software engineering and web browsing, and is widely reused as the agent scaffold in benchmark comparisons.
+    zh: 原名 OpenDevin 的平台：Agent 像人类开发者那样写代码、操作命令行、浏览网页，并内置沙箱执行、多 Agent 协作与基准评测接入。在涵盖软件工程与网页浏览的 15 个挑战任务上评测 Agent，也常被其他基准复用为 Agent 脚手架。
+  blurb:
+    en: 'Sandboxed agent platform reused as a benchmark scaffold'
+    zh: '带沙箱的 Agent 平台，常被复用为基准脚手架'
+  tags: [sandbox, agent-platform, reproducible-execution, scaffold]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: browsergym-2024
+  name: BrowserGym
+  title: 'The BrowserGym Ecosystem for Web Agent Research'
+  type: framework
+  stage: execution-isolation
+  url: https://arxiv.org/abs/2412.05467
+  access: open
+  year: 2024
+  summary:
+    en: 'A unified gym-like environment with well-defined observation and action spaces, plus AgentLab for agent creation, testing and analysis, built explicitly to fix fragmentation and inconsistent evaluation methodology across web-agent benchmarks. Demonstrates the payoff with the first large-scale multi-benchmark run: 6 LLMs across 6 benchmarks under one harness.'
+    zh: 统一的类 gym 环境，具有明确定义的观测与动作空间，并配套 AgentLab 用于 Agent 创建、测试与分析；其目标正是解决网页 Agent 基准碎片化与评测口径不一致的问题。用首次大规模多基准实验验证收益：同一套 Harness 下 6 个模型跨 6 个基准对比。
+  blurb:
+    en: 'Unified observation/action space across web benchmarks'
+    zh: '跨网页基准统一的观测与动作空间'
+  tags: [observation-space, action-space, cross-benchmark, standardization]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agentops-2024
+  name: AgentOps
+  title: 'AgentOps: Enabling Observability of LLM Agents'
+  type: paper
+  stage: observation-evidence
+  url: https://arxiv.org/abs/2411.05285
+  access: open
+  year: 2024
+  summary:
+    en: A taxonomy of AgentOps derived from a systematic mapping study of existing tooling, enumerating which artifacts and associated data must be traced across the whole agent lifecycle to make agents observable. Serves as a reference template for designing monitoring, logging and analytics infrastructure, and frames observability as a safety prerequisite rather than a debugging convenience.
+    zh: 基于对现有工具的系统映射研究提出的 AgentOps 分类体系，逐项列出为实现可观测性必须在 Agent 全生命周期追踪的产物与关联数据。它可作为设计监控、日志与分析基础设施的参照模板，并把可观测性定位为安全前提而非调试便利。
+  blurb:
+    en: 'Taxonomy of what must be traced across the agent lifecycle'
+    zh: '梳理 Agent 全生命周期必须追踪的产物'
+  tags: [observability, lifecycle, tracing, taxonomy]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agentsight-2025
+  name: AgentSight
+  title: 'AgentSight: System-Level Observability for AI Agents Using eBPF'
+  type: paper
+  stage: observation-evidence
+  url: https://arxiv.org/abs/2508.02736
+  access: open
+  year: 2025
+  summary:
+    en: Names the semantic gap that breaks agent observability — tools see either high-level intent (prompts) or low-level actions (syscalls) but cannot correlate them. Boundary tracing with eBPF intercepts TLS-encrypted LLM traffic for intent and kernel events for effects, then causally correlates the two streams without instrumenting the agent, at under 3% overhead. Detects prompt injection, wasteful reasoning loops and multi-agent bottlenecks.
+    zh: 点出破坏 Agent 可观测性的语义断层——工具要么看到高层意图（提示词），要么看到底层动作（系统调用），无法关联两者。用 eBPF 做边界追踪：拦截 TLS 加密的 LLM 流量获取意图、监听内核事件获取实际影响，再因果关联两条流，无需改造被测 Agent，开销低于 3%。可检出提示注入、浪费型推理循环与多 Agent 瓶颈。
+  blurb:
+    en: 'eBPF boundary tracing: correlates intent with system effects'
+    zh: 'eBPF 边界追踪，把意图与系统影响关联起来'
+  tags: [ebpf, boundary-tracing, intent-action-correlation, low-overhead]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: watson-2024
+  name: Watson
+  title: 'Watson: A Cognitive Observability Framework for the Reasoning of LLM-Powered Agents'
+  type: paper
+  stage: observation-evidence
+  url: https://arxiv.org/abs/2411.03455
+  access: open
+  year: 2024
+  summary:
+    en: Introduces cognitive observability — the ability to recover and inspect the reasoning process of an agent — as a distinct requirement from runtime observability. Argues that agents' high autonomy and opaque reasoning defeat traditional software observability, and provides a framework for inspecting reasoning rather than only inputs and outputs.
+    zh: 提出"认知可观测性"——恢复并检视 Agent 推理过程的能力——作为独立于运行时可观测性的需求。指出 Agent 的高自主性与不透明推理使传统软件可观测性方法失效，并提供检视推理过程（而非只看输入输出）的框架。
+  blurb:
+    en: 'Cognitive observability: inspect the reasoning, not just I/O'
+    zh: '认知可观测性：检视推理过程而非只看输入输出'
+  tags: [cognitive-observability, reasoning-trace, opacity]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: mt-bench-llm-as-judge-2023
+  name: MT-Bench / LLM-as-a-Judge
+  title: 'Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena'
+  type: paper
+  stage: verification-grading
+  url: https://arxiv.org/abs/2306.05685
+  access: open
+  venue: NeurIPS 2023 Datasets and Benchmarks
+  year: 2023
+  summary:
+    en: The paper that made LLM-as-a-judge a first-class evaluation method and, crucially, catalogued its failure modes — position bias, verbosity bias, self-enhancement bias and limited reasoning — with mitigations, then checked judge agreement against human preferences. Any judge-orchestration design has to answer these four biases.
+    zh: 让 LLM-as-a-judge 成为正式评测方法的关键论文，更重要的是它系统列出了判分器自身的失效模式——位置偏见、冗长偏见、自我增强偏见与推理能力有限——并给出缓解手段，再以人类偏好校验判分一致性。任何判分编排设计都必须回应这四类偏见。
+  blurb:
+    en: 'Named the four biases every judge design must answer'
+    zh: '点出每个判分设计都必须回应的四类偏见'
+  tags: [llm-as-judge, position-bias, verbosity-bias, self-enhancement]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: g-eval-2023
+  name: G-Eval
+  title: 'G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment'
+  type: paper
+  stage: verification-grading
+  url: https://arxiv.org/abs/2303.16634
+  access: open
+  year: 2023
+  summary:
+    en: 'Makes the case for reference-free LLM metrics: BLEU and ROUGE correlate weakly with human judgment on tasks needing creativity and diversity. Proposes chain-of-thought style scoring with GPT-4 and reports better human alignment, establishing the rubric-plus-reasoning pattern later judge systems build on.'
+    zh: 论证无参考 LLM 指标的合理性：在需要创造性与多样性的任务上，BLEU 与 ROUGE 与人类判断相关性弱。提出用 GPT-4 做思维链式打分并获得更好的人类一致性，确立了后续判分系统普遍沿用的"评分标准 + 推理过程"模式。
+  blurb:
+    en: 'Reference-free scoring with chain-of-thought and GPT-4'
+    zh: '用思维链加 GPT-4 做无参考打分'
+  tags: [reference-free, chain-of-thought, human-alignment, nlg]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: prometheus-2-2024
+  name: Prometheus 2
+  title: 'Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models'
+  type: paper
+  stage: verification-grading
+  url: https://arxiv.org/abs/2405.01535
+  access: open
+  venue: EMNLP 2024
+  year: 2024
+  summary:
+    en: Builds an open evaluator model in response to transparency, controllability and affordability limits of using proprietary models as judges. Addresses two concrete defects of existing open evaluators — scores diverging substantially from human scores, and inability to do both direct assessment and pairwise ranking — making it a practical drop-in for judge orchestration.
+    zh: 针对用闭源模型做判分器在透明性、可控性与成本上的局限，构建开源评测模型。直接回应现有开源判分器的两个缺陷：给出的分数与人类评分差距明显，以及无法同时支持直接打分与成对比较，因而可直接用于判分编排。
+  blurb:
+    en: 'Open evaluator model for direct assessment and pairwise ranking'
+    zh: '开源判分模型，支持直接打分与成对比较'
+  tags: [open-judge, direct-assessment, pairwise-ranking, calibration]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agent-as-a-judge-2024
+  name: Agent-as-a-Judge
+  title: 'Agent-as-a-Judge: Evaluate Agents with Agents'
+  type: paper
+  stage: verification-grading
+  url: https://arxiv.org/abs/2410.10934
+  access: open
+  year: 2024
+  summary:
+    en: Argues that outcome-only grading ignores the step-by-step nature of agentic systems while expert review does not scale, then uses agentic systems to grade agentic systems — an extension of LLM-as-a-Judge that yields intermediate feedback across the whole task-solving process rather than a single final verdict.
+    zh: 指出只看结果的判分忽略了 Agent 系统的逐步过程，而专家评审又无法规模化；于是用 Agent 系统去评判 Agent 系统——作为 LLM-as-a-Judge 的延伸，在整个解题过程中给出中间反馈，而不是只给一个最终结论。
+  blurb:
+    en: 'Agents grading agents with intermediate feedback'
+    zh: '用 Agent 评判 Agent，给出过程级中间反馈'
+  tags: [process-grading, intermediate-feedback, agent-judge]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: judgebench-2025
+  name: JudgeBench
+  title: 'JudgeBench: A Benchmark for Evaluating LLM-based Judges'
+  type: benchmark
+  stage: verification-grading
+  url: https://arxiv.org/abs/2410.12784
+  access: open
+  venue: ICLR 2025
+  year: 2024
+  summary:
+    en: Scrutinizes the reliability of judges themselves, noting that existing benchmarks mostly test alignment with human preference — which is a poor ground truth on harder tasks. JudgeBench instead targets challenging response pairs where crowdsourced preference is unreliable, exposing how much judge quality is assumed rather than measured.
+    zh: 反过来审视判分器自身的可靠性：现有基准多在测"与人类偏好是否一致"，而在更难的任务上人类偏好本身并不是可靠的真值。JudgeBench 改用众包偏好不可靠的困难回答对，揭示判分质量在很大程度上是被假定而非被测量的。
+  blurb:
+    en: 'Tests judges where crowdsourced preference is unreliable'
+    zh: '在众包偏好不可靠处检验判分器'
+  tags: [judge-evaluation, ground-truth, hard-pairs, reliability]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: rewardbench-2-2025
+  name: RewardBench 2
+  title: 'RewardBench 2: Advancing Reward Model Evaluation'
+  type: benchmark
+  stage: verification-grading
+  url: https://arxiv.org/abs/2506.01937
+  access: open
+  year: 2025
+  summary:
+    en: Extends reward-model evaluation to harder, more discriminative comparisons, motivated by the observation that progress in evaluation has not kept pace with the use of reward models as training targets. Relevant to agent grading because rubric and reward scoring share the same calibration problem.
+    zh: 把奖励模型评测扩展到更难、更具区分度的比较上，其动因是"评测方法的进展没有跟上奖励模型作为训练目标的使用速度"。对 Agent 判分同样适用：评分标准与奖励打分共享同一套校准问题。
+  blurb:
+    en: 'Harder, more discriminative reward-model comparisons'
+    zh: '更难、更具区分度的奖励模型比较'
+  tags: [reward-model, discriminative-eval, calibration, benchmark]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: adding-error-bars-to-evals-2024
+  name: Adding Error Bars to Evals
+  title: 'Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations'
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2411.00640
+  access: open
+  year: 2024
+  summary:
+    en: Treats evaluation as an experiment and imports the statistical literature evaluations had been ignoring. By conceptualizing evaluation questions as drawn from an unseen super-population, it gives formulas for variance, standard errors and the sample sizes needed to detect a given effect — the basis for saying whether two scores actually differ.
+    zh: 把评测当作实验，引入评测界此前忽视的统计学文献。将评测题目视为从不可见超总体中抽样，给出方差、标准误以及"要检出某个效应需要多大样本量"的公式——这是判断两个分数是否真的不同的基础。
+  blurb:
+    en: 'Variance, standard errors and the sample size you need'
+    zh: '给出方差、标准误与所需样本量公式'
+  tags: [variance, standard-error, sample-size, effect-detection]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: leaderboard-illusion-2025
+  name: The Leaderboard Illusion
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2504.20879
+  access: open
+  year: 2025
+  summary:
+    en: "Documents how a prominent leaderboard's playing field gets distorted: undisclosed private testing lets a handful of providers try multiple variants before release and retract scores, so the ranking reflects access to the arena as much as model capability. A concrete, measured case for treating leaderboard position as a claim requiring disclosure of testing conditions."
+    zh: 记录某主流榜单的竞争环境如何被扭曲：未披露的私下测试让少数厂商在公开发布前试多个变体并可撤回分数，于是排名既反映模型能力也反映"进入竞技场的权限"。这是"榜单名次是需要披露测试条件的断言"这一主张的具体且可测量的案例。
+  blurb:
+    en: 'Undisclosed private testing distorts leaderboard ranks'
+    zh: '未披露的私下测试扭曲榜单排名'
+  tags: [leaderboard, private-testing, disclosure, distortion]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: tinybenchmarks-2024
+  name: tinyBenchmarks
+  title: 'tinyBenchmarks: evaluating LLMs with fewer examples'
+  type: paper
+  stage: metrics-comparability
+  url: https://arxiv.org/abs/2402.14992
+  access: open
+  venue: ICML 2024
+  year: 2024
+  summary:
+    en: Shows how to estimate benchmark performance from far fewer examples — for example reproducing MMLU-level estimates with a small subset — which turns evaluation cost into a controllable sampling-design variable rather than a fixed expense. The direct counterweight to "more items is always better".
+    zh: 展示如何用远少的样本估计基准表现——例如用小规模子集复现 MMLU 量级的估计——从而把评测成本变成可控的抽样设计变量，而不是固定开销。这是"题目越多越好"的直接反证。
+  blurb:
+    en: 'Estimates benchmark scores from far fewer examples'
+    zh: '用远少的样本估计基准分数'
+  tags: [sampling, cost-reduction, estimation, benchmark-design]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: efficient-agents-2025
+  name: Efficient Agents
+  title: 'Efficient Agents: Building Effective Agents While Reducing Cost'
+  type: paper
+  stage: efficiency-cost
+  url: https://arxiv.org/abs/2508.02694
+  access: open
+  year: 2025
+  summary:
+    en: A systematic study of the efficiency-effectiveness trade-off in agent systems, asking how much complexity agentic tasks inherently require, when added components pay for themselves, and where cost actually accrues. Frames efficiency as a measured dimension of agent quality rather than an operational afterthought.
+    zh: 系统研究 Agent 系统中的效率—效果权衡：Agent 任务本身需要多少复杂度、新增组件何时才值回成本、开销究竟产生在哪里。它把效率当作 Agent 质量的被测维度，而不是上线后的运维杂项。
+  blurb:
+    en: 'Systematic study of the efficiency-effectiveness trade-off'
+    zh: '系统研究效率与效果的权衡'
+  tags: [cost-effectiveness, complexity, trade-off, measurement]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: agentic-plan-caching-2025
+  name: Agentic Plan Caching
+  title: 'Agentic Plan Caching: Test-Time Memory for Fast and Cost-Efficient LLM Agents'
+  type: paper
+  stage: efficiency-cost
+  url: https://arxiv.org/abs/2506.14852
+  access: open
+  venue: NeurIPS 2025
+  year: 2025
+  summary:
+    en: Shows why chatbot-oriented caching (context caching, semantic caching) is insufficient for agents, whose outputs depend on external data and environmental context, then proposes extracting, storing, adapting and reusing plans as a test-time memory to cut cost and latency. A concrete mechanism behind latency and token metrics.
+    zh: 说明面向聊天机器人的缓存（上下文缓存、语义缓存）为何不适用于 Agent——其输出依赖外部数据与环境上下文；进而提出把"计划"抽取、存储、适配并复用于测试时记忆，以降低时延与成本。这是时延与 Token 指标背后的一种具体机制。
+  blurb:
+    en: 'Caches and reuses plans to cut agent latency and cost'
+    zh: '缓存并复用计划以降低时延与成本'
+  tags: [caching, latency, token-cost, test-time-memory]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: swe-bench-plus-2024
+  name: SWE-Bench+
+  title: 'SWE-Bench+: Enhanced Coding Benchmark for LLMs'
+  type: paper
+  stage: improvement-loop
+  url: https://arxiv.org/abs/2410.06992
+  access: open
+  year: 2024
+  summary:
+    en: Systematically audits the quality of SWE-bench itself and shows that reported solution rates are inflated by weak or leakage-prone test cases — the benchmark needed fixing before model progress on it could be trusted. The canonical example of a result that only improves because the measurement was repaired.
+    zh: 系统审计 SWE-bench 自身的质量，说明其报告的解决率被弱化或易泄漏的测试用例抬高——在信任模型进步之前，必须先修好基准。这是"分数提升其实源于修好了度量"的典型样本。
+  blurb:
+    en: 'Shows SWE-bench scores were inflated by weak tests'
+    zh: '说明 SWE-bench 分数被弱测试用例抬高'
+  tags: [benchmark-quality, test-leakage, inflated-scores, audit]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: openai-evals
+  name: OpenAI Evals
+  type: repo
+  stage: foundations
+  url: https://github.com/openai/evals
+  access: open
+  summary:
+    en: OpenAI's open framework and registry for evaluating LLMs and LLM systems, including a public collection of benchmark-style eval definitions. Historically the template that many teams copied when building their first in-house eval harness.
+    zh: OpenAI 开源的 LLM 与 LLM 系统评测框架及注册表，含一批公开的基准式评测定义。历史上是许多团队搭建第一套内部评测 Harness 时参照的模板。
+  blurb:
+    en: 'Open framework and public eval registry from OpenAI'
+    zh: 'OpenAI 的开源评测框架与公开评测注册表'
+  tags: [framework, eval-registry, reference-implementation]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: lm-evaluation-harness
+  name: EleutherAI lm-evaluation-harness
+  type: repo
+  stage: foundations
+  url: https://github.com/EleutherAI/lm-evaluation-harness
+  access: open
+  summary:
+    en: The de facto open harness for few-shot evaluation of language models, and the engine behind the Open LLM Leaderboard. Its value to this list is that it makes a scoring configuration reproducible across teams — the same task, prompt format and metric definition can be re-run by anyone.
+    zh: 语言模型少样本评测事实上的开源 Harness，也是 Open LLM Leaderboard 背后的引擎。它对本书单的价值在于让打分配置可跨团队复现：同一任务、同一提示格式与同一指标定义，任何人都能重跑。
+  blurb:
+    en: 'De facto open harness behind the Open LLM Leaderboard'
+    zh: 'Open LLM Leaderboard 背后的开源 Harness'
+  tags: [harness, few-shot, reproducibility, leaderboard-engine]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: openai-simple-evals
+  name: openai/simple-evals
+  type: repo
+  stage: foundations
+  url: https://github.com/openai/simple-evals
+  access: open
+  summary:
+    en: 'A deliberately minimal reference implementation of several common evals, useful precisely because it is small: teams can read the whole scoring path and see how much of a benchmark result depends on prompt wording, sampling and grading choices.'
+    zh: 若干常见评测的刻意极简参考实现。其价值恰在于小：团队可以读完整个打分链路，看清一个基准结果在多大程度上取决于提示措辞、采样与判分选择。
+  blurb:
+    en: 'Deliberately minimal reference implementations of common evals'
+    zh: '刻意极简的常见评测参考实现'
+  tags: [minimal-reference, transparency, grading-path]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: promptfoo
+  name: promptfoo
+  type: tool
+  stage: verification-grading
+  url: https://github.com/promptfoo/promptfoo
+  access: open
+  summary:
+    en: An open CLI and library for testing prompts, agents and RAGs, with assertion-based grading plus red-teaming and pentesting modes. Practical when the grader should be deterministic assertions first and model-graded rubrics second, and when eval needs to live in CI next to the code.
+    zh: 开源 CLI 与库，用于测试提示、Agent 与 RAG，支持基于断言的判分以及红队与渗透测试模式。适用于"先确定性断言、再模型评分"的判分策略，也适合把评测放进代码旁 CI 的场景。
+  blurb:
+    en: 'Assertion-based prompt/agent testing with red-teaming built in'
+    zh: '基于断言的提示与 Agent 测试，内置红队'
+  tags: [assertions, red-teaming, ci, cli]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: ragas
+  name: Ragas
+  type: framework
+  stage: verification-grading
+  url: https://github.com/explodinggradients/ragas
+  access: open
+  summary:
+    en: An evaluation framework for LLM applications that supplies named, decomposable metrics — notably faithfulness and answer relevance for retrieval-augmented systems — instead of a single opaque score. Useful as a worked example of turning a subjective quality into explicit, separately measurable components.
+    zh: 面向 LLM 应用的评测框架，提供具名、可分解的指标——尤其是检索增强场景的忠实度与答案相关性——而不是一个不透明的总分。可作为"把主观质量拆成可分别测量的成分"的范例。
+  blurb:
+    en: 'Named, decomposable RAG metrics instead of one opaque score'
+    zh: '具名可分解的 RAG 指标，而非单一总分'
+  tags: [rag, faithfulness, decomposable-metrics, framework]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: langfuse
+  name: Langfuse
+  type: tool
+  stage: observation-evidence
+  url: https://github.com/langfuse/langfuse
+  access: open
+  summary:
+    en: An open-source AI engineering platform providing agent observability and tracing alongside evaluation. Relevant because it makes the trace the first-class artifact — spans, prompts and outputs are recorded so a score can later be traced back to the run that produced it.
+    zh: 开源 AI 工程平台，提供 Agent 可观测性与链路追踪，并集成评测能力。其相关性在于把轨迹当作一等产物：span、提示与输出都被记录，使一个分数日后能回溯到产生它的那次运行。
+  blurb:
+    en: 'Open tracing platform that makes the trace a first-class artifact'
+    zh: '开源追踪平台，把轨迹当作一等产物'
+  tags: [tracing, observability, open-source, trace-artifact]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: arize-phoenix
+  name: Arize Phoenix
+  type: tool
+  stage: observation-evidence
+  url: https://github.com/Arize-ai/phoenix
+  access: open
+  summary:
+    en: Open-source AI observability and evaluation tooling built around traces and spans, with OpenTelemetry-based instrumentation. Notable for treating evaluation as something applied to recorded traces rather than only to fresh runs, which is what makes regression analysis on production traffic possible.
+    zh: 以 trace 与 span 为中心的开源 AI 可观测性与评测工具，基于 OpenTelemetry 埋点。其特点是把评测施加于已记录的轨迹，而不只是新发起的运行——这正是能对生产流量做回归分析的前提。
+  blurb:
+    en: 'Evaluates recorded traces, enabling regression on real traffic'
+    zh: '对已记录轨迹做评测，可对真实流量回归'
+  tags: [tracing, opentelemetry, regression, observability]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: openllmetry
+  name: OpenLLMetry
+  type: tool
+  stage: observation-evidence
+  url: https://github.com/traceloop/openllmetry
+  access: open
+  summary:
+    en: 'OpenTelemetry-based instrumentation for GenAI and LLM applications, so agent runs emit standard traces that existing observability backends already understand. The interoperability argument: agent evidence should not require a bespoke storage and query stack.'
+    zh: 面向生成式 AI 与 LLM 应用的开源 OpenTelemetry 埋点，使 Agent 运行输出标准轨迹，现有可观测性后端即可消费。其互操作性主张是：Agent 证据不应强依赖一套自建的存储与查询栈。
+  blurb:
+    en: 'OpenTelemetry instrumentation so agent traces fit existing backends'
+    zh: 'OpenTelemetry 埋点，让 Agent 轨迹接入现有后端'
+  tags: [opentelemetry, instrumentation, interoperability, standards]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
+- id: openinference
+  name: OpenInference
+  type: framework
+  stage: observation-evidence
+  url: https://github.com/Arize-ai/openinference
+  access: open
+  summary:
+    en: 'An OpenTelemetry-based semantic convention for AI observability, standardizing what an LLM or agent span should contain. Its contribution to evaluation is definitional: a trace is only auditable if the fields that carry evidence are agreed on in advance.'
+    zh: 面向 AI 可观测性的 OpenTelemetry 语义约定，规范一条 LLM 或 Agent span 应包含什么。它对评测的贡献是定义性的：只有当承载证据的字段事先取得一致，轨迹才是可审计的。
+  blurb:
+    en: 'Semantic conventions for what an LLM/agent span must contain'
+    zh: '规定 LLM/Agent span 应含字段的语义约定'
+  tags: [semantic-conventions, standards, span-schema, auditable]
+  added: 2026-12-10
+  verified: 2026-12-10
+  status: active
