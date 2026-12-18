@@ -2,6 +2,8 @@
 
 > How do we know what happened, and what can each kind of evidence prove?
 
+- **[agentest](https://github.com/srpadmanabhuni/agentest)** · `Tool` · 2026
+  Open-source command-line tool and pytest plugin that checks recorded agent traces, including OpenTelemetry GenAI traces, offline with deterministic rules on tool calls, approvals before gated actions and whether a reply matches what the tools did, reporting pass, fail or n/a with an evidence line and without an LLM judge.
 - **[AgentSight](https://arxiv.org/abs/2508.02736)** · `Paper` · 2025
   *AgentSight: System-Level Observability for AI Agents Using eBPF*
   Names the semantic gap that breaks agent observability — tools see either high-level intent (prompts) or low-level actions (syscalls) but cannot correlate them. Boundary tracing with eBPF intercepts TLS-encrypted LLM traffic for intent and kernel events for effects, then causally correlates the two streams without instrumenting the agent, at under 3% overhead. Detects prompt injection, wasteful reasoning loops and multi-agent bottlenecks.

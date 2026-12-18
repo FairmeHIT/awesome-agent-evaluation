@@ -2,6 +2,8 @@
 
 > 如何知道发生了什么？每类证据能证明什么？
 
+- **[agentest](https://github.com/srpadmanabhuni/agentest)** · `工具` · 2026
+  开源命令行工具与 pytest 插件，以确定性规则离线检查已记录的 Agent 轨迹（包括 OpenTelemetry GenAI 轨迹），涵盖工具调用、关键操作前的审批以及回复是否与工具实际执行结果一致；每项检查给出 pass、fail 或 n/a 及证据说明，不使用 LLM 评审。
 - **[AgentSight](https://arxiv.org/abs/2508.02736)** · `论文` · 2025
   *AgentSight: System-Level Observability for AI Agents Using eBPF*
   点出破坏 Agent 可观测性的语义断层——工具要么看到高层意图（提示词），要么看到底层动作（系统调用），无法关联两者。用 eBPF 做边界追踪：拦截 TLS 加密的 LLM 流量获取意图、监听内核事件获取实际影响，再因果关联两条流，无需改造被测 Agent，开销低于 3%。可检出提示注入、浪费型推理循环与多 Agent 瓶颈。

@@ -118,6 +118,7 @@
 
 *如何知道发生了什么？每类证据能证明什么？ [浏览全部 →](docs/zh/observation-evidence.md)*
 
+*   [🔧 agentest](https://github.com/srpadmanabhuni/agentest) - 对已记录 Agent 轨迹做离线确定性检查
 *   [📄 AgentSight](https://arxiv.org/abs/2508.02736) - eBPF 边界追踪，把意图与系统影响关联起来
 *   [📄 AgentOps](https://arxiv.org/abs/2411.05285) - 梳理 Agent 全生命周期必须追踪的产物
 *   [📄 Watson](https://arxiv.org/abs/2411.03455) - 认知可观测性：检视推理过程而非只看输入输出
