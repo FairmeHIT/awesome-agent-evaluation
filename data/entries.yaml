@@ -2429,3 +2429,20 @@
   added: 2026-12-10
   verified: 2026-12-10
   status: active
+- id: agentest
+  name: agentest
+  type: tool
+  stage: observation-evidence
+  url: https://github.com/srpadmanabhuni/agentest
+  access: open
+  year: 2026
+  summary:
+    en: 'Open-source command-line tool and pytest plugin that checks recorded agent traces, including OpenTelemetry GenAI traces, offline with deterministic rules on tool calls, approvals before gated actions and whether a reply matches what the tools did, reporting pass, fail or n/a with an evidence line and without an LLM judge.'
+    zh: 开源命令行工具与 pytest 插件，以确定性规则离线检查已记录的 Agent 轨迹（包括 OpenTelemetry GenAI 轨迹），涵盖工具调用、关键操作前的审批以及回复是否与工具实际执行结果一致；每项检查给出 pass、fail 或 n/a 及证据说明，不使用 LLM 评审。
+  blurb:
+    en: 'Offline deterministic checks on recorded agent traces'
+    zh: '对已记录 Agent 轨迹做离线确定性检查'
+  tags: [tracing, opentelemetry, regression, deterministic]
+  added: 2026-12-18
+  verified: 2026-12-18
+  status: active

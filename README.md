@@ -118,6 +118,7 @@ Organised as a ten-stage evaluation pipeline: what to measure, how to run it rep
 
 *How do we know what happened, and what can each kind of evidence prove? [Browse all →](docs/en/observation-evidence.md)*
 
+*   [🔧 agentest](https://github.com/srpadmanabhuni/agentest) - Offline deterministic checks on recorded agent traces
 *   [📄 AgentSight](https://arxiv.org/abs/2508.02736) - eBPF boundary tracing: correlates intent with system effects
 *   [📄 AgentOps](https://arxiv.org/abs/2411.05285) - Taxonomy of what must be traced across the agent lifecycle
 *   [📄 Watson](https://arxiv.org/abs/2411.03455) - Cognitive observability: inspect the reasoning, not just I/O
