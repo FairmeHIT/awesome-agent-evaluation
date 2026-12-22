@@ -123,6 +123,7 @@ Organised as a ten-stage evaluation pipeline: what to measure, how to run it rep
 *   [📄 Watson](https://arxiv.org/abs/2411.03455) - Cognitive observability: inspect the reasoning, not just I/O
 *   [🔧 Arize Phoenix](https://github.com/Arize-ai/phoenix) - Evaluates recorded traces, enabling regression on real traffic
 *   [🔧 Langfuse](https://github.com/langfuse/langfuse) - Open tracing platform that makes the trace a first-class artifact
+*   [🔧 NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - Offline verification of supported AI execution evidence archives
 *   [🧱 OpenInference](https://github.com/Arize-ai/openinference) - Semantic conventions for what an LLM/agent span must contain
 *   [🔧 OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry instrumentation so agent traces fit existing backends
 

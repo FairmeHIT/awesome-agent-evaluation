@@ -123,6 +123,7 @@
 *   [📄 Watson](https://arxiv.org/abs/2411.03455) - 认知可观测性：检视推理过程而非只看输入输出
 *   [🔧 Arize Phoenix](https://github.com/Arize-ai/phoenix) - 对已记录轨迹做评测，可对真实流量回归
 *   [🔧 Langfuse](https://github.com/langfuse/langfuse) - 开源追踪平台，把轨迹当作一等产物
+*   [🔧 NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - 离线验证受支持的 AI 执行证据归档
 *   [🧱 OpenInference](https://github.com/Arize-ai/openinference) - 规定 LLM/Agent span 应含字段的语义约定
 *   [🔧 OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry 埋点，让 Agent 轨迹接入现有后端
 

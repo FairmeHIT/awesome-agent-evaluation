@@ -15,6 +15,8 @@
   以 trace 与 span 为中心的开源 AI 可观测性与评测工具，基于 OpenTelemetry 埋点。其特点是把评测施加于已记录的轨迹，而不只是新发起的运行——这正是能对生产流量做回归分析的前提。
 - **[Langfuse](https://github.com/langfuse/langfuse)** · `工具`
   开源 AI 工程平台，提供 Agent 可观测性与链路追踪，并集成评测能力。其相关性在于把轨迹当作一等产物：span、提示与输出都被记录，使一个分数日后能回溯到产生它的那次运行。
+- **[NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway)** · `工具`
+  离线验证受支持的 AI 执行证据归档。公开的一致性测试语料和逐项检查结果可帮助评测团队核查记录完整性，并了解哪些检查实际执行。
 - **[OpenInference](https://github.com/Arize-ai/openinference)** · `框架`
   面向 AI 可观测性的 OpenTelemetry 语义约定，规范一条 LLM 或 Agent span 应包含什么。它对评测的贡献是定义性的：只有当承载证据的字段事先取得一致，轨迹才是可审计的。
 - **[OpenLLMetry](https://github.com/traceloop/openllmetry)** · `工具`

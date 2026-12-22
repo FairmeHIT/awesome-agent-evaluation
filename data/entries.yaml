@@ -2429,3 +2429,19 @@
   added: 2026-12-10
   verified: 2026-12-10
   status: active
+- id: neomundi-evidence-verify
+  name: NeoMundi Evidence Verify
+  type: tool
+  stage: observation-evidence
+  url: https://github.com/neomundi-io/neomundi-evidence-gateway
+  access: open
+  summary:
+    en: 'Verifies supported AI execution evidence archives offline. The public conformance corpus and per-check results help evaluation teams check record integrity and see which checks could be run.'
+    zh: '离线验证受支持的 AI 执行证据归档。公开的一致性测试语料和逐项检查结果可帮助评测团队核查记录完整性，并了解哪些检查实际执行。'
+  blurb:
+    en: 'Offline verification of supported AI execution evidence archives'
+    zh: '离线验证受支持的 AI 执行证据归档'
+  tags: [evidence, verification, audit]
+  added: 2026-12-22
+  verified: 2026-12-22
+  status: active

@@ -15,6 +15,8 @@
   Open-source AI observability and evaluation tooling built around traces and spans, with OpenTelemetry-based instrumentation. Notable for treating evaluation as something applied to recorded traces rather than only to fresh runs, which is what makes regression analysis on production traffic possible.
 - **[Langfuse](https://github.com/langfuse/langfuse)** · `Tool`
   An open-source AI engineering platform providing agent observability and tracing alongside evaluation. Relevant because it makes the trace the first-class artifact — spans, prompts and outputs are recorded so a score can later be traced back to the run that produced it.
+- **[NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway)** · `Tool`
+  Verifies supported AI execution evidence archives offline. The public conformance corpus and per-check results help evaluation teams check record integrity and see which checks could be run.
 - **[OpenInference](https://github.com/Arize-ai/openinference)** · `Framework`
   An OpenTelemetry-based semantic convention for AI observability, standardizing what an LLM or agent span should contain. Its contribution to evaluation is definitional: a trace is only auditable if the fields that carry evidence are agreed on in advance.
 - **[OpenLLMetry](https://github.com/traceloop/openllmetry)** · `Tool`
