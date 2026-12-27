@@ -209,6 +209,7 @@
 
 *如何让评测长期可信、可审计？ [浏览全部 →](docs/zh/safety-governance.md)*
 
+*   [📊 AIGov Core runtime enforcement benchmark](https://github.com/AIGovDev/aigov-openai-agents-runtime-benchmark) - 使用真实 AIGov Core 和脚本化的 OpenAI Agents SDK 工具调用，对比直接调用、仅授权决策和签名执行，并独立观察合成 SQLite 状态变化。不涉及实时模型或生产环境。
 *   [📄 Auditing-Tampering](https://arxiv.org/abs/2609.00069) - 检测对评测产物的篡改
 *   [📄 HarnessRisk](https://arxiv.org/abs/2608.17597) - 梳理源自 Harness 而非模型的风险
 *   [📄 Memory-to-Skills](https://arxiv.org/abs/2607.16621) - 把情景记忆固化为稳定技能
