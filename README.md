@@ -209,6 +209,7 @@ Organised as a ten-stage evaluation pipeline: what to measure, how to run it rep
 
 *How do we keep evaluations trustworthy and auditable over time? [Browse all →](docs/en/safety-governance.md)*
 
+*   [📊 AIGov Core runtime enforcement benchmark](https://github.com/AIGovDev/aigov-openai-agents-runtime-benchmark) - Reproducible scripted OpenAI Agents SDK trials compare direct calls, decision-only checks and signed execution against actual Core with separately observed synthetic SQLite effects. No live model or production claims.
 *   [📄 Auditing-Tampering](https://arxiv.org/abs/2609.00069) - Detects tampering with evaluation artifacts
 *   [📄 HarnessRisk](https://arxiv.org/abs/2608.17597) - Catalogues risks that originate in the harness, not the model
 *   [📄 Memory-to-Skills](https://arxiv.org/abs/2607.16621) - Consolidates episodic memory into durable skills

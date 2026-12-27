@@ -2,6 +2,8 @@
 
 > How do we keep evaluations trustworthy and auditable over time?
 
+- **[AIGov Core runtime enforcement benchmark](https://github.com/AIGovDev/aigov-openai-agents-runtime-benchmark)** · `Benchmark` · 2026
+  Reproducible scripted OpenAI Agents SDK trials compare direct calls, decision-only checks and signed execution against actual Core with separately observed synthetic SQLite effects. No live model or production claims.
 - **[Auditing-Tampering](https://arxiv.org/abs/2609.00069)** · `Paper` · 2026
   *Auditing Harness Tampering in Self-Improving Agents*
   Self-improving agents iteratively modify their own harness to push the frontier of their performance. However, such modifications can produce illusory performance gains or compromise integrity constraints such as authorization, provenance, and completeness without genuinely improving capability.
