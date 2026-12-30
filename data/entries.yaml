@@ -2429,3 +2429,22 @@
   added: 2026-12-10
   verified: 2026-12-10
   status: active
+- id: aicc-bench-2026
+  name: AICC Bench
+  title: "AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?"
+  type: benchmark
+  stage: task-benchmark
+  url: https://arxiv.org/abs/2612.30293
+  access: open
+  year: 2026
+  venue: arXiv
+  summary:
+    en: "Tests whether a full-duplex assistant searches when earlier results lack the answer. It scores the words a caller has heard by each deadline, separating speech onset from the delivery of a correct answer."
+    zh: "评测全双工语音助手在已有检索结果不足时是否会再次搜索，并根据来电者在各时限内听到的内容评分，区分开始说话和给出正确答案的时间。"
+  blurb:
+    en: "Search decisions and time to a correct spoken answer"
+    zh: "检索决策与给出正确口头答案所需的时间"
+  tags: [voice-agents, tool-use, retrieval, latency]
+  added: 2026-12-30
+  verified: 2026-12-30
+  status: active
