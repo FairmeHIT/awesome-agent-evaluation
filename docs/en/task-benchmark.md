@@ -2,6 +2,9 @@
 
 > What do we ask the agent to do, and how are tasks versioned and audited?
 
+- **[AICC Bench](https://arxiv.org/abs/2612.30293)** · `Benchmark` · 2026 · arXiv
+  *AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?*
+  Tests whether a full-duplex assistant searches when earlier results lack the answer. It scores the words a caller has heard by each deadline, separating speech onset from the delivery of a correct answer.
 - **[Multi-SWE-bench](https://arxiv.org/abs/2504.02605)** · `Benchmark` · 2025
   *Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving*
   Extends issue resolving beyond Python to Java, TypeScript, JavaScript, Go, Rust, C and C++, with 1,632 high-quality instances curated from 2,456 candidates by 68 expert annotators. Evaluates models through three representative scaffolds (Agentless, SWE-agent, OpenHands) and open-sources the whole data-production pipeline.

@@ -75,6 +75,7 @@
 
 *让 agent 做什么？任务如何版本化与审计？ [浏览全部 →](docs/zh/task-benchmark.md)*
 
+*   [📊 AICC Bench](https://arxiv.org/abs/2612.30293) - 检索决策与给出正确口头答案所需的时间
 *   [📊 Multi-SWE-bench](https://arxiv.org/abs/2504.02605) - 七种语言、68 位专家标注的 1,632 个实例
 *   [📊 SWE-Lancer](https://arxiv.org/abs/2502.12115) - 1,400 个 Upwork 任务，按金额口径判分
 *   [📊 AgentBoard](https://arxiv.org/abs/2401.13178) - 在成功率之外增加细粒度进度率

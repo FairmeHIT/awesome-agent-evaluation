@@ -75,6 +75,7 @@ Organised as a ten-stage evaluation pipeline: what to measure, how to run it rep
 
 *What do we ask the agent to do, and how are tasks versioned and audited? [Browse all →](docs/en/task-benchmark.md)*
 
+*   [📊 AICC Bench](https://arxiv.org/abs/2612.30293) - Search decisions and time to a correct spoken answer
 *   [📊 Multi-SWE-bench](https://arxiv.org/abs/2504.02605) - 1,632 expert-annotated instances across seven languages
 *   [📊 SWE-Lancer](https://arxiv.org/abs/2502.12115) - 1,400 Upwork tasks worth $1M, scored in money
 *   [📊 AgentBoard](https://arxiv.org/abs/2401.13178) - Adds a fine-grained progress rate alongside success rate

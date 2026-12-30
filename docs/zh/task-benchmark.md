@@ -2,6 +2,9 @@
 
 > 让 agent 做什么？任务如何版本化与审计？
 
+- **[AICC Bench](https://arxiv.org/abs/2612.30293)** · `基准` · 2026 · arXiv
+  *AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?*
+  评测全双工语音助手在已有检索结果不足时是否会再次搜索，并根据来电者在各时限内听到的内容评分，区分开始说话和给出正确答案的时间。
 - **[Multi-SWE-bench](https://arxiv.org/abs/2504.02605)** · `基准` · 2025
   *Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving*
   把修题任务从 Python 扩展到 Java、TypeScript、JavaScript、Go、Rust、C 与 C++，由 68 位专家从 2,456 个候选中标注出 1,632 个高质量实例。用三种代表性脚手架（Agentless、SWE-agent、OpenHands）评测模型，并开源整套数据生产流水线。
